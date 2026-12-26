@@ -148,12 +148,9 @@ python -m unittest discover -s tests -v
 - 快照分析按提交全量重新计算，未利用文件级增量缓存；对超大仓库建议通过 `--snapshots` 与 `--exclude` 控制规模。
 - 未解析跨仓库、动态 import 与条件导入的依赖关系。
 
-## 提交前需要完成的事项
+## 参与贡献
 
-1. **填写组员信息**：打开 `docs/大作业报告.docx`，在封面信息表与附录 A 的“（请填写）”处填入真实姓名、学号、分工与贡献占比；组员少于 5 人时删除多余行。若同时使用 Markdown 版本，请同步修改 `docs/大作业报告.md` 并重新执行 `python scripts/build_doc.py`。
-2. **更新目录**：DOCX 中的目录是 Word 域，首次打开时按提示“更新域”，或全选后按 `F9` 生成带页码的目录。
-3. **GitHub 提交**：由组长创建仓库并邀请组员，每位成员使用自己的 GitHub 账号在功能分支提交并合并，保留真实提交记录；本仓库未由工具自动创建远端。
-4. **提交材料**：电子版（`docs/大作业报告.docx`、可选的 Markdown 版与 `examples/reports/`）发送至助教邮箱；纸质版打印 DOCX；GitHub 仓库公开并打标签 `v1.0`。
+欢迎通过 Issue 和 Pull Request 参与改进。提交代码前请运行 `python -m unittest discover -s tests -v` 确认测试通过；提交信息建议使用 Conventional Commits 前缀（如 `feat:`、`fix:`、`docs:`、`test:`、`refactor:`），每次提交聚焦一个功能点或问题。
 
 ## 许可
 
