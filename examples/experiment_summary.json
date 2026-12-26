@@ -1,0 +1,598 @@
+{
+  "demo_repository": {
+    "repo_name": "mini_ledger",
+    "commits": 36,
+    "fix_commits": 10,
+    "fix_ratio": 27.78,
+    "contributors": 3,
+    "categories": {
+      "chore": 2,
+      "feat": 11,
+      "fix": 10,
+      "test": 4,
+      "docs": 3,
+      "refactor": 4,
+      "perf": 2
+    },
+    "latest_snapshot": {
+      "commit": "f63fa41b907f673cd5169f5ddb0ff3a43675469e",
+      "short_hash": "f63fa41",
+      "sloc": 524,
+      "functions": 58,
+      "classes": 10,
+      "avg_complexity": 1.6551724137931034,
+      "max_complexity": 13,
+      "mean_mi": 52.626860558950526,
+      "docstring_coverage": 20.58823529411765,
+      "annotation_coverage": 59.42118226600986,
+      "smell_count": 4
+    },
+    "snapshots": [
+      {
+        "id": 25,
+        "commit": "190f41ba9f6d63ac4d223bf2ad80bc14b8504435",
+        "short_hash": "190f41b",
+        "authored_at": "2025-01-06T10:00:00+08:00",
+        "python_files": 1,
+        "total_lines": 3,
+        "sloc": 2,
+        "functions": 0,
+        "classes": 0,
+        "avg_complexity": 0.0,
+        "max_complexity": 0,
+        "mean_mi": 87.1098945369554,
+        "docstring_coverage": 100.0,
+        "annotation_coverage": 100.0,
+        "smell_count": 0
+      },
+      {
+        "id": 26,
+        "commit": "f5e26c64f93ea3759301f51c6299b917cc428367",
+        "short_hash": "f5e26c6",
+        "authored_at": "2025-02-10T15:10:00+08:00",
+        "python_files": 7,
+        "total_lines": 205,
+        "sloc": 159,
+        "functions": 19,
+        "classes": 5,
+        "avg_complexity": 1.4210526315789473,
+        "max_complexity": 4,
+        "mean_mi": 60.900768169627504,
+        "docstring_coverage": 29.166666666666668,
+        "annotation_coverage": 73.6842105263158,
+        "smell_count": 0
+      },
+      {
+        "id": 27,
+        "commit": "3758b26815dc26764b8ce31a5a21470cc6ed9225",
+        "short_hash": "3758b26",
+        "authored_at": "2025-03-28T16:35:00+08:00",
+        "python_files": 10,
+        "total_lines": 309,
+        "sloc": 242,
+        "functions": 25,
+        "classes": 5,
+        "avg_complexity": 1.6,
+        "max_complexity": 6,
+        "mean_mi": 58.47257188831238,
+        "docstring_coverage": 26.666666666666668,
+        "annotation_coverage": 76.0,
+        "smell_count": 1
+      },
+      {
+        "id": 28,
+        "commit": "854863a47e698b7d5be5fba9e486e4d42afa423a",
+        "short_hash": "854863a",
+        "authored_at": "2025-05-16T10:05:00+08:00",
+        "python_files": 13,
+        "total_lines": 397,
+        "sloc": 311,
+        "functions": 29,
+        "classes": 6,
+        "avg_complexity": 1.793103448275862,
+        "max_complexity": 8,
+        "mean_mi": 56.84986089180843,
+        "docstring_coverage": 31.428571428571427,
+        "annotation_coverage": 79.3103448275862,
+        "smell_count": 2
+      },
+      {
+        "id": 29,
+        "commit": "f0df6d3fa2b66d4d7cdf3072752f6a778f2825b0",
+        "short_hash": "f0df6d3",
+        "authored_at": "2025-07-07T10:40:00+08:00",
+        "python_files": 17,
+        "total_lines": 559,
+        "sloc": 439,
+        "functions": 43,
+        "classes": 9,
+        "avg_complexity": 1.744186046511628,
+        "max_complexity": 12,
+        "mean_mi": 54.68147511305591,
+        "docstring_coverage": 23.076923076923077,
+        "annotation_coverage": 66.66666666666666,
+        "smell_count": 4
+      },
+      {
+        "id": 30,
+        "commit": "cf3a13705c2393ec46c79d841c8fb8ef658d8471",
+        "short_hash": "cf3a137",
+        "authored_at": "2025-08-28T14:45:00+08:00",
+        "python_files": 17,
+        "total_lines": 613,
+        "sloc": 482,
+        "functions": 50,
+        "classes": 9,
+        "avg_complexity": 1.7,
+        "max_complexity": 13,
+        "mean_mi": 53.24368098613263,
+        "docstring_coverage": 23.728813559322035,
+        "annotation_coverage": 62.85714285714286,
+        "smell_count": 4
+      },
+      {
+        "id": 31,
+        "commit": "72bf6375b1974ec79a87c79e46f09d6f75b4aef7",
+        "short_hash": "72bf637",
+        "authored_at": "2025-11-03T14:15:00+08:00",
+        "python_files": 17,
+        "total_lines": 628,
+        "sloc": 493,
+        "functions": 52,
+        "classes": 9,
+        "avg_complexity": 1.7115384615384615,
+        "max_complexity": 13,
+        "mean_mi": 52.9861883408026,
+        "docstring_coverage": 22.950819672131146,
+        "annotation_coverage": 64.28571428571429,
+        "smell_count": 4
+      },
+      {
+        "id": 32,
+        "commit": "f63fa41b907f673cd5169f5ddb0ff3a43675469e",
+        "short_hash": "f63fa41",
+        "authored_at": "2025-12-18T11:30:00+08:00",
+        "python_files": 18,
+        "total_lines": 670,
+        "sloc": 524,
+        "functions": 58,
+        "classes": 10,
+        "avg_complexity": 1.6551724137931034,
+        "max_complexity": 13,
+        "mean_mi": 52.626860558950526,
+        "docstring_coverage": 20.58823529411765,
+        "annotation_coverage": 59.42118226600986,
+        "smell_count": 4
+      }
+    ],
+    "smell_distribution": {
+      "high_complexity": 1,
+      "broad_except": 1,
+      "unused_import": 2
+    },
+    "hotspots": [
+      {
+        "path": "mini_ledger/cli.py",
+        "churn": 115,
+        "commits": 8,
+        "fix_touches": 1,
+        "complexity_max": 13,
+        "complexity_avg": 3.6,
+        "sloc": 86,
+        "risk_score": 86.67
+      },
+      {
+        "path": "mini_ledger/service.py",
+        "churn": 65,
+        "commits": 6,
+        "fix_touches": 3,
+        "complexity_max": 3,
+        "complexity_avg": 1.7142857142857142,
+        "sloc": 44,
+        "risk_score": 55.18
+      },
+      {
+        "path": "mini_ledger/storage.py",
+        "churn": 96,
+        "commits": 3,
+        "fix_touches": 0,
+        "complexity_max": 4,
+        "complexity_avg": 1.5,
+        "sloc": 81,
+        "risk_score": 50.97
+      },
+      {
+        "path": "mini_ledger/importer.py",
+        "churn": 35,
+        "commits": 4,
+        "fix_touches": 3,
+        "complexity_max": 6,
+        "complexity_avg": 6.0,
+        "sloc": 26,
+        "risk_score": 49.06
+      },
+      {
+        "path": "tests/test_importer.py",
+        "churn": 58,
+        "commits": 3,
+        "fix_touches": 2,
+        "complexity_max": 1,
+        "complexity_avg": 1.0,
+        "sloc": 47,
+        "risk_score": 40.86
+      },
+      {
+        "path": "mini_ledger/utils.py",
+        "churn": 37,
+        "commits": 4,
+        "fix_touches": 2,
+        "complexity_max": 2,
+        "complexity_avg": 1.5,
+        "sloc": 22,
+        "risk_score": 34.04
+      },
+      {
+        "path": "mini_ledger/recurring.py",
+        "churn": 37,
+        "commits": 2,
+        "fix_touches": 1,
+        "complexity_max": 4,
+        "complexity_avg": 2.5,
+        "sloc": 28,
+        "risk_score": 31.98
+      },
+      {
+        "path": "tests/test_budget.py",
+        "churn": 42,
+        "commits": 2,
+        "fix_touches": 1,
+        "complexity_max": 1,
+        "complexity_avg": 1.0,
+        "sloc": 32,
+        "risk_score": 27.24
+      },
+      {
+        "path": "mini_ledger/budget.py",
+        "churn": 24,
+        "commits": 2,
+        "fix_touches": 1,
+        "complexity_max": 4,
+        "complexity_avg": 4.0,
+        "sloc": 19,
+        "risk_score": 26.33
+      },
+      {
+        "path": "tests/test_service.py",
+        "churn": 36,
+        "commits": 2,
+        "fix_touches": 1,
+        "complexity_max": 1,
+        "complexity_avg": 1.0,
+        "sloc": 26,
+        "risk_score": 24.63
+      }
+    ],
+    "dependency": {
+      "node_count": 18,
+      "edge_count": 29,
+      "cycle_count": 0,
+      "cycles": []
+    },
+    "report_paths": {
+      "markdown": "examples/reports/mini_ledger/report.md",
+      "html": "examples/reports/mini_ledger/report.html",
+      "summary": "examples/reports/mini_ledger/summary.json",
+      "assets": "examples/reports/mini_ledger/assets",
+      "charts": {
+        "activity": "assets/commit_activity.png",
+        "evolution": "assets/evolution.png",
+        "smells": "assets/smell_distribution.png",
+        "hotspots": "assets/hotspots.png",
+        "dependency": "assets/dependency.png"
+      }
+    }
+  },
+  "real_projects": {
+    "click": {
+      "package": "click",
+      "path": "site-packages/click",
+      "elapsed_seconds": 0.264,
+      "summary": {
+        "python_files": 17,
+        "total_lines": 11865,
+        "sloc": 8888,
+        "functions": 556,
+        "classes": 85,
+        "avg_complexity": 3.2212,
+        "max_complexity": 47,
+        "mean_mi": 16.9629,
+        "docstring_coverage": 39.0016,
+        "annotation_coverage": 99.5305,
+        "smell_count": 100,
+        "parse_error_count": 0
+      },
+      "smell_distribution": {
+        "too_many_arguments": 26,
+        "broad_except": 21,
+        "high_complexity": 27,
+        "long_function": 23,
+        "deep_nesting": 2,
+        "todo_comment": 1
+      },
+      "top_complex_functions": [
+        {
+          "path": "click/core.py",
+          "qualname": "Option.__init__",
+          "lineno": 2789,
+          "complexity": 47,
+          "nesting": 4,
+          "sloc": 111
+        },
+        {
+          "path": "click/core.py",
+          "qualname": "Option.get_help_extra",
+          "lineno": 3159,
+          "complexity": 33,
+          "nesting": 3,
+          "sloc": 64
+        },
+        {
+          "path": "click/_textwrap.py",
+          "qualname": "TextWrapper._wrap_chunks",
+          "lineno": 66,
+          "complexity": 30,
+          "nesting": 6,
+          "sloc": 82
+        },
+        {
+          "path": "click/core.py",
+          "qualname": "Context.__init__",
+          "lineno": 306,
+          "complexity": 28,
+          "nesting": 2,
+          "sloc": 89
+        },
+        {
+          "path": "click/termui.py",
+          "qualname": "style",
+          "lineno": 576,
+          "complexity": 23,
+          "nesting": 2,
+          "sloc": 110
+        }
+      ],
+      "dependency": {
+        "node_count": 17,
+        "edge_count": 61,
+        "cycle_count": 50
+      }
+    },
+    "jinja2": {
+      "package": "jinja2",
+      "path": "site-packages/jinja2",
+      "elapsed_seconds": 0.331,
+      "summary": {
+        "python_files": 25,
+        "total_lines": 14425,
+        "sloc": 11094,
+        "functions": 775,
+        "classes": 160,
+        "avg_complexity": 2.7187,
+        "max_complexity": 43,
+        "mean_mi": 23.438,
+        "docstring_coverage": 50.5882,
+        "annotation_coverage": 98.5186,
+        "smell_count": 119,
+        "parse_error_count": 0
+      },
+      "smell_distribution": {
+        "unused_import": 26,
+        "high_complexity": 26,
+        "broad_except": 25,
+        "too_many_arguments": 19,
+        "long_function": 18,
+        "todo_comment": 1,
+        "deep_nesting": 4
+      },
+      "top_complex_functions": [
+        {
+          "path": "jinja2/lexer.py",
+          "qualname": "Lexer.tokeniter",
+          "lineno": 669,
+          "complexity": 43,
+          "nesting": 7,
+          "sloc": 132
+        },
+        {
+          "path": "jinja2/compiler.py",
+          "qualname": "CodeGenerator.visit_For",
+          "lineno": 1181,
+          "complexity": 29,
+          "nesting": 2,
+          "sloc": 108
+        },
+        {
+          "path": "jinja2/ext.py",
+          "qualname": "InternationalizationExtension.parse",
+          "lineno": 355,
+          "complexity": 25,
+          "nesting": 3,
+          "sloc": 98
+        },
+        {
+          "path": "jinja2/utils.py",
+          "qualname": "urlize",
+          "lineno": 230,
+          "complexity": 25,
+          "nesting": 4,
+          "sloc": 88
+        },
+        {
+          "path": "jinja2/compiler.py",
+          "qualname": "CodeGenerator.visit_Output",
+          "lineno": 1503,
+          "complexity": 19,
+          "nesting": 3,
+          "sloc": 51
+        }
+      ],
+      "dependency": {
+        "node_count": 25,
+        "edge_count": 91,
+        "cycle_count": 50
+      }
+    },
+    "flask": {
+      "package": "flask",
+      "path": "site-packages/flask",
+      "elapsed_seconds": 0.154,
+      "summary": {
+        "python_files": 24,
+        "total_lines": 9199,
+        "sloc": 6744,
+        "functions": 367,
+        "classes": 47,
+        "avg_complexity": 2.5559,
+        "max_complexity": 22,
+        "mean_mi": 26.5475,
+        "docstring_coverage": 60.8696,
+        "annotation_coverage": 99.684,
+        "smell_count": 37,
+        "parse_error_count": 0
+      },
+      "smell_distribution": {
+        "too_many_arguments": 10,
+        "high_complexity": 11,
+        "long_function": 9,
+        "broad_except": 6,
+        "bare_except": 1
+      },
+      "top_complex_functions": [
+        {
+          "path": "flask/sansio/blueprints.py",
+          "qualname": "Blueprint.register",
+          "lineno": 273,
+          "complexity": 22,
+          "nesting": 2,
+          "sloc": 84
+        },
+        {
+          "path": "flask/app.py",
+          "qualname": "Flask.make_response",
+          "lineno": 1129,
+          "complexity": 16,
+          "nesting": 3,
+          "sloc": 107
+        },
+        {
+          "path": "flask/cli.py",
+          "qualname": "load_dotenv",
+          "lineno": 706,
+          "complexity": 13,
+          "nesting": 3,
+          "sloc": 50
+        },
+        {
+          "path": "flask/cli.py",
+          "qualname": "routes_command",
+          "lineno": 1069,
+          "complexity": 13,
+          "nesting": 2,
+          "sloc": 36
+        },
+        {
+          "path": "flask/debughelpers.py",
+          "qualname": "explain_template_loading_attempts",
+          "lineno": 124,
+          "complexity": 13,
+          "nesting": 2,
+          "sloc": 48
+        }
+      ],
+      "dependency": {
+        "node_count": 24,
+        "edge_count": 95,
+        "cycle_count": 50
+      }
+    }
+  },
+  "self_analysis": {
+    "package": "qwerty",
+    "path": "qwerty",
+    "elapsed_seconds": 0.152,
+    "summary": {
+      "python_files": 14,
+      "total_lines": 4639,
+      "sloc": 4076,
+      "functions": 169,
+      "classes": 26,
+      "avg_complexity": 4.2189,
+      "max_complexity": 48,
+      "mean_mi": 25.8987,
+      "docstring_coverage": 32.3077,
+      "annotation_coverage": 96.4304,
+      "smell_count": 48,
+      "parse_error_count": 0
+    },
+    "smell_distribution": {
+      "unused_import": 7,
+      "todo_comment": 3,
+      "high_complexity": 17,
+      "deep_nesting": 1,
+      "long_function": 13,
+      "too_many_arguments": 3,
+      "broad_except": 4
+    },
+    "top_complex_functions": [
+      {
+        "path": "qwerty/report.py",
+        "qualname": "build_markdown",
+        "lineno": 245,
+        "complexity": 48,
+        "nesting": 3,
+        "sloc": 316
+      },
+      {
+        "path": "qwerty/ast_analyzer.py",
+        "qualname": "AstAnalyzer.analyze_source",
+        "lineno": 567,
+        "complexity": 29,
+        "nesting": 3,
+        "sloc": 210
+      },
+      {
+        "path": "qwerty/report.py",
+        "qualname": "_conclusions",
+        "lineno": 144,
+        "complexity": 26,
+        "nesting": 2,
+        "sloc": 91
+      },
+      {
+        "path": "qwerty/report.py",
+        "qualname": "markdown_to_html",
+        "lineno": 626,
+        "complexity": 25,
+        "nesting": 3,
+        "sloc": 131
+      },
+      {
+        "path": "qwerty/git_reader.py",
+        "qualname": "GitRepository._parse_log",
+        "lineno": 160,
+        "complexity": 16,
+        "nesting": 3,
+        "sloc": 58
+      }
+    ],
+    "dependency": {
+      "node_count": 14,
+      "edge_count": 31,
+      "cycle_count": 0
+    }
+  },
+  "timings": {
+    "demo_analyze_seconds": 0.792,
+    "demo_report_seconds": 0.807
+  }
+}

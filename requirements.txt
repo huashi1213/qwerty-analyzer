@@ -1,0 +1,3 @@
+# 核心分析仅依赖 Python 标准库；以下为依赖图与报告图表所需的开源库
+networkx>=2.8
+matplotlib>=3.5

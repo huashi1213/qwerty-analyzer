@@ -1,0 +1,2232 @@
+{
+  "path": "site-packages/jinja2",
+  "analyzed_at": "2026-12-24T07:07:27.008683+00:00",
+  "summary": {
+    "python_files": 25,
+    "total_lines": 14425,
+    "sloc": 11094,
+    "functions": 775,
+    "classes": 160,
+    "avg_complexity": 2.7187,
+    "max_complexity": 43,
+    "mean_mi": 23.438,
+    "docstring_coverage": 50.5882,
+    "annotation_coverage": 98.5186,
+    "smell_count": 119,
+    "parse_error_count": 0
+  },
+  "smell_distribution": {
+    "unused_import": 26,
+    "high_complexity": 26,
+    "broad_except": 25,
+    "too_many_arguments": 19,
+    "long_function": 18,
+    "todo_comment": 1,
+    "deep_nesting": 4
+  },
+  "files": [
+    {
+      "path": "jinja2/__init__.py",
+      "lines": 38,
+      "sloc": 36,
+      "blank_lines": 2,
+      "comment_lines": 0,
+      "functions": 0,
+      "classes": 0,
+      "complexity_total": 0,
+      "complexity_avg": 0.0,
+      "complexity_max": 0,
+      "halstead_volume": 1213.699534288858,
+      "halstead_difficulty": 6.0,
+      "halstead_effort": 7282.197205733149,
+      "maintainability_index": 44.455886144403095,
+      "docstring_coverage": 100.0,
+      "annotation_coverage": 100.0,
+      "smell_count": 0,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/_identifier.py",
+      "lines": 6,
+      "sloc": 4,
+      "blank_lines": 1,
+      "comment_lines": 1,
+      "functions": 0,
+      "classes": 0,
+      "complexity_total": 0,
+      "complexity_avg": 0.0,
+      "complexity_max": 0,
+      "halstead_volume": 31.69925001442312,
+      "halstead_difficulty": 3.125,
+      "halstead_effort": 99.06015629507226,
+      "maintainability_index": 76.35632025540676,
+      "docstring_coverage": 100.0,
+      "annotation_coverage": 100.0,
+      "smell_count": 0,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/async_utils.py",
+      "lines": 99,
+      "sloc": 63,
+      "blank_lines": 31,
+      "comment_lines": 5,
+      "functions": 11,
+      "classes": 1,
+      "complexity_total": 19,
+      "complexity_avg": 1.7272727272727273,
+      "complexity_max": 3,
+      "halstead_volume": 3096.3612489364955,
+      "halstead_difficulty": 35.75308641975309,
+      "halstead_effort": 110704.47132000113,
+      "maintainability_index": 36.073937760953456,
+      "docstring_coverage": 0.0,
+      "annotation_coverage": 61.904761904761905,
+      "smell_count": 1,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/bccache.py",
+      "lines": 408,
+      "sloc": 309,
+      "blank_lines": 77,
+      "comment_lines": 22,
+      "functions": 26,
+      "classes": 5,
+      "complexity_total": 56,
+      "complexity_avg": 2.1538461538461537,
+      "complexity_max": 13,
+      "halstead_volume": 10267.464893038781,
+      "halstead_difficulty": 60.345238095238095,
+      "halstead_effort": 619592.6136049236,
+      "maintainability_index": 17.30611840970017,
+      "docstring_coverage": 51.61290322580645,
+      "annotation_coverage": 98.24561403508773,
+      "smell_count": 6,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/compiler.py",
+      "lines": 1998,
+      "sloc": 1558,
+      "blank_lines": 301,
+      "comment_lines": 139,
+      "functions": 118,
+      "classes": 8,
+      "complexity_total": 382,
+      "complexity_avg": 3.23728813559322,
+      "complexity_max": 29,
+      "halstead_volume": 99948.22128684074,
+      "halstead_difficulty": 131.58620689655172,
+      "halstead_effort": 13151807.32519256,
+      "maintainability_index": 0.0,
+      "docstring_coverage": 38.888888888888886,
+      "annotation_coverage": 100.0,
+      "smell_count": 16,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/constants.py",
+      "lines": 20,
+      "sloc": 19,
+      "blank_lines": 0,
+      "comment_lines": 1,
+      "functions": 0,
+      "classes": 0,
+      "complexity_total": 0,
+      "complexity_avg": 0.0,
+      "complexity_max": 0,
+      "halstead_volume": 4.754887502163468,
+      "halstead_difficulty": 0.5,
+      "halstead_effort": 2.377443751081734,
+      "maintainability_index": 67.36397002678245,
+      "docstring_coverage": 100.0,
+      "annotation_coverage": 100.0,
+      "smell_count": 0,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/debug.py",
+      "lines": 191,
+      "sloc": 133,
+      "blank_lines": 34,
+      "comment_lines": 24,
+      "functions": 3,
+      "classes": 0,
+      "complexity_total": 24,
+      "complexity_avg": 8.0,
+      "complexity_max": 9,
+      "halstead_volume": 5175.83418239505,
+      "halstead_difficulty": 49.442477876106196,
+      "halstead_effort": 255906.06705346148,
+      "maintainability_index": 26.589014013919137,
+      "docstring_coverage": 100.0,
+      "annotation_coverage": 100.0,
+      "smell_count": 2,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/defaults.py",
+      "lines": 48,
+      "sloc": 39,
+      "blank_lines": 6,
+      "comment_lines": 3,
+      "functions": 0,
+      "classes": 0,
+      "complexity_total": 0,
+      "complexity_avg": 0.0,
+      "complexity_max": 0,
+      "halstead_volume": 1112.131097392958,
+      "halstead_difficulty": 9.344262295081968,
+      "halstead_effort": 10392.04468055715,
+      "maintainability_index": 43.96334962248912,
+      "docstring_coverage": 100.0,
+      "annotation_coverage": 100.0,
+      "smell_count": 1,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/environment.py",
+      "lines": 1672,
+      "sloc": 1357,
+      "blank_lines": 275,
+      "comment_lines": 40,
+      "functions": 73,
+      "classes": 5,
+      "complexity_total": 185,
+      "complexity_avg": 2.5342465753424657,
+      "complexity_max": 13,
+      "halstead_volume": 59667.21772539815,
+      "halstead_difficulty": 142.36842105263156,
+      "halstead_effort": 8494727.576168524,
+      "maintainability_index": 0.0,
+      "docstring_coverage": 70.51282051282051,
+      "annotation_coverage": 99.64539007092199,
+      "smell_count": 21,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/exceptions.py",
+      "lines": 166,
+      "sloc": 112,
+      "blank_lines": 43,
+      "comment_lines": 11,
+      "functions": 8,
+      "classes": 9,
+      "complexity_total": 20,
+      "complexity_avg": 2.5,
+      "complexity_max": 6,
+      "halstead_volume": 3945.035311038099,
+      "halstead_difficulty": 49.109589041095894,
+      "halstead_effort": 193739.06287769295,
+      "maintainability_index": 29.782578788209232,
+      "docstring_coverage": 52.94117647058823,
+      "annotation_coverage": 94.11764705882354,
+      "smell_count": 0,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/ext.py",
+      "lines": 870,
+      "sloc": 677,
+      "blank_lines": 149,
+      "comment_lines": 44,
+      "functions": 43,
+      "classes": 8,
+      "complexity_total": 136,
+      "complexity_avg": 3.1627906976744184,
+      "complexity_max": 25,
+      "halstead_volume": 36207.15625767355,
+      "halstead_difficulty": 107.19947506561681,
+      "halstead_effort": 3881388.1444413676,
+      "maintainability_index": 5.90749753251642,
+      "docstring_coverage": 33.333333333333336,
+      "annotation_coverage": 100.0,
+      "smell_count": 15,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/filters.py",
+      "lines": 1873,
+      "sloc": 1397,
+      "blank_lines": 453,
+      "comment_lines": 23,
+      "functions": 85,
+      "classes": 2,
+      "complexity_total": 220,
+      "complexity_avg": 2.588235294117647,
+      "complexity_max": 14,
+      "halstead_volume": 55660.741968273454,
+      "halstead_difficulty": 129.715953307393,
+      "halstead_effort": 7220086.206211409,
+      "maintainability_index": 0.0,
+      "docstring_coverage": 58.62068965517241,
+      "annotation_coverage": 100.0,
+      "smell_count": 12,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/idtracking.py",
+      "lines": 318,
+      "sloc": 239,
+      "blank_lines": 73,
+      "comment_lines": 6,
+      "functions": 40,
+      "classes": 3,
+      "complexity_total": 85,
+      "complexity_avg": 2.125,
+      "complexity_max": 7,
+      "halstead_volume": 15845.32805243156,
+      "halstead_difficulty": 94.36363636363636,
+      "halstead_effort": 1495222.7744021781,
+      "maintainability_index": 18.42413133612714,
+      "docstring_coverage": 18.6046511627907,
+      "annotation_coverage": 100.0,
+      "smell_count": 1,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/lexer.py",
+      "lines": 868,
+      "sloc": 674,
+      "blank_lines": 122,
+      "comment_lines": 72,
+      "functions": 33,
+      "classes": 7,
+      "complexity_total": 108,
+      "complexity_avg": 3.272727272727273,
+      "complexity_max": 43,
+      "halstead_volume": 30190.352058174503,
+      "halstead_difficulty": 83.06451612903226,
+      "halstead_effort": 2507746.985477398,
+      "maintainability_index": 6.487427469844879,
+      "docstring_coverage": 62.5,
+      "annotation_coverage": 94.28571428571429,
+      "smell_count": 7,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/loaders.py",
+      "lines": 693,
+      "sloc": 514,
+      "blank_lines": 135,
+      "comment_lines": 44,
+      "functions": 32,
+      "classes": 9,
+      "complexity_total": 93,
+      "complexity_avg": 2.90625,
+      "complexity_max": 9,
+      "halstead_volume": 21727.020078583093,
+      "halstead_difficulty": 106.55652173913043,
+      "halstead_effort": 2315155.6873300625,
+      "maintainability_index": 10.10451670428466,
+      "docstring_coverage": 31.70731707317073,
+      "annotation_coverage": 100.0,
+      "smell_count": 2,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/meta.py",
+      "lines": 112,
+      "sloc": 80,
+      "blank_lines": 22,
+      "comment_lines": 10,
+      "functions": 5,
+      "classes": 1,
+      "complexity_total": 19,
+      "complexity_avg": 3.8,
+      "complexity_max": 12,
+      "halstead_volume": 2596.377658510691,
+      "halstead_difficulty": 32.303030303030305,
+      "halstead_effort": 83870.86618098173,
+      "maintainability_index": 34.067503677064536,
+      "docstring_coverage": 83.33333333333333,
+      "annotation_coverage": 100.0,
+      "smell_count": 3,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/nativetypes.py",
+      "lines": 130,
+      "sloc": 98,
+      "blank_lines": 29,
+      "comment_lines": 3,
+      "functions": 8,
+      "classes": 3,
+      "complexity_total": 20,
+      "complexity_avg": 2.5,
+      "complexity_max": 6,
+      "halstead_volume": 3943.754467284335,
+      "halstead_difficulty": 39.88636363636364,
+      "halstead_effort": 157302.02477463655,
+      "maintainability_index": 31.04860050206581,
+      "docstring_coverage": 36.36363636363637,
+      "annotation_coverage": 100.0,
+      "smell_count": 2,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/nodes.py",
+      "lines": 1206,
+      "sloc": 872,
+      "blank_lines": 325,
+      "comment_lines": 9,
+      "functions": 48,
+      "classes": 72,
+      "complexity_total": 132,
+      "complexity_avg": 2.75,
+      "complexity_max": 11,
+      "halstead_volume": 42333.91491068838,
+      "halstead_difficulty": 95.61310782241014,
+      "halstead_effort": 4047677.1709003844,
+      "maintainability_index": 3.089662863215964,
+      "docstring_coverage": 67.5,
+      "annotation_coverage": 95.04950495049505,
+      "smell_count": 11,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/optimizer.py",
+      "lines": 48,
+      "sloc": 35,
+      "blank_lines": 11,
+      "comment_lines": 2,
+      "functions": 3,
+      "classes": 1,
+      "complexity_total": 6,
+      "complexity_avg": 2.0,
+      "complexity_max": 4,
+      "halstead_volume": 1096.5833226629713,
+      "halstead_difficulty": 26.382352941176467,
+      "halstead_effort": 28930.448247902506,
+      "maintainability_index": 44.76233784782879,
+      "docstring_coverage": 25.0,
+      "annotation_coverage": 100.0,
+      "smell_count": 1,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/parser.py",
+      "lines": 1049,
+      "sloc": 911,
+      "blank_lines": 109,
+      "comment_lines": 29,
+      "functions": 58,
+      "classes": 1,
+      "complexity_total": 220,
+      "complexity_avg": 3.793103448275862,
+      "complexity_max": 12,
+      "halstead_volume": 58361.138597967525,
+      "halstead_difficulty": 151.74634146341464,
+      "halstead_effort": 8856089.265880847,
+      "maintainability_index": 1.5585278403893474,
+      "docstring_coverage": 27.11864406779661,
+      "annotation_coverage": 100.0,
+      "smell_count": 6,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/runtime.py",
+      "lines": 1062,
+      "sloc": 809,
+      "blank_lines": 207,
+      "comment_lines": 46,
+      "functions": 82,
+      "classes": 12,
+      "complexity_total": 161,
+      "complexity_avg": 1.9634146341463414,
+      "complexity_max": 15,
+      "halstead_volume": 36334.152960947256,
+      "halstead_difficulty": 107.84496124031008,
+      "halstead_effort": 3918455.3177728546,
+      "maintainability_index": 4.370644641751379,
+      "docstring_coverage": 42.5531914893617,
+      "annotation_coverage": 98.125,
+      "smell_count": 3,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/sandbox.py",
+      "lines": 436,
+      "sloc": 327,
+      "blank_lines": 68,
+      "comment_lines": 41,
+      "functions": 18,
+      "classes": 4,
+      "complexity_total": 60,
+      "complexity_avg": 3.3333333333333335,
+      "complexity_max": 17,
+      "halstead_volume": 13250.569880470062,
+      "halstead_difficulty": 60.9041095890411,
+      "halstead_effort": 807014.1601173959,
+      "maintainability_index": 15.83546210236798,
+      "docstring_coverage": 68.18181818181819,
+      "annotation_coverage": 98.30508474576271,
+      "smell_count": 3,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/tests.py",
+      "lines": 256,
+      "sloc": 183,
+      "blank_lines": 71,
+      "comment_lines": 2,
+      "functions": 23,
+      "classes": 0,
+      "complexity_total": 28,
+      "complexity_avg": 1.2173913043478262,
+      "complexity_max": 3,
+      "halstead_volume": 5287.903272275745,
+      "halstead_difficulty": 35.51470588235294,
+      "halstead_effort": 187798.32944920476,
+      "maintainability_index": 24.412750560765758,
+      "docstring_coverage": 100.0,
+      "annotation_coverage": 100.0,
+      "smell_count": 2,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/utils.py",
+      "lines": 766,
+      "sloc": 575,
+      "blank_lines": 170,
+      "comment_lines": 21,
+      "functions": 52,
+      "classes": 6,
+      "complexity_total": 116,
+      "complexity_avg": 2.230769230769231,
+      "complexity_max": 25,
+      "halstead_volume": 22986.08517183722,
+      "halstead_difficulty": 77.83104395604396,
+      "halstead_effort": 1789031.0053866329,
+      "maintainability_index": 8.961624535463535,
+      "docstring_coverage": 62.06896551724138,
+      "annotation_coverage": 100.0,
+      "smell_count": 3,
+      "parse_error": null
+    },
+    {
+      "path": "jinja2/visitor.py",
+      "lines": 92,
+      "sloc": 73,
+      "blank_lines": 19,
+      "comment_lines": 0,
+      "functions": 6,
+      "classes": 3,
+      "complexity_total": 17,
+      "complexity_avg": 2.8333333333333335,
+      "complexity_max": 9,
+      "halstead_volume": 2628.5614873892614,
+      "halstead_difficulty": 48.09375,
+      "halstead_effort": 126417.37903412728,
+      "maintainability_index": 35.02753913532228,
+      "docstring_coverage": 66.66666666666667,
+      "annotation_coverage": 100.0,
+      "smell_count": 1,
+      "parse_error": null
+    }
+  ],
+  "complex_functions": [
+    {
+      "path": "jinja2/lexer.py",
+      "qualname": "Lexer.tokeniter",
+      "lineno": 669,
+      "complexity": 43,
+      "nesting": 7,
+      "sloc": 132,
+      "args_count": 4
+    },
+    {
+      "path": "jinja2/compiler.py",
+      "qualname": "CodeGenerator.visit_For",
+      "lineno": 1181,
+      "complexity": 29,
+      "nesting": 2,
+      "sloc": 108,
+      "args_count": 2
+    },
+    {
+      "path": "jinja2/ext.py",
+      "qualname": "InternationalizationExtension.parse",
+      "lineno": 355,
+      "complexity": 25,
+      "nesting": 3,
+      "sloc": 98,
+      "args_count": 1
+    },
+    {
+      "path": "jinja2/utils.py",
+      "qualname": "urlize",
+      "lineno": 230,
+      "complexity": 25,
+      "nesting": 4,
+      "sloc": 88,
+      "args_count": 5
+    },
+    {
+      "path": "jinja2/compiler.py",
+      "qualname": "CodeGenerator.visit_Output",
+      "lineno": 1503,
+      "complexity": 19,
+      "nesting": 3,
+      "sloc": 51,
+      "args_count": 2
+    },
+    {
+      "path": "jinja2/compiler.py",
+      "qualname": "CodeGenerator.pop_assign_tracking",
+      "lineno": 784,
+      "complexity": 17,
+      "nesting": 3,
+      "sloc": 42,
+      "args_count": 1
+    },
+    {
+      "path": "jinja2/compiler.py",
+      "qualname": "CodeGenerator.visit_Template",
+      "lineno": 829,
+      "complexity": 17,
+      "nesting": 3,
+      "sloc": 94,
+      "args_count": 2
+    },
+    {
+      "path": "jinja2/sandbox.py",
+      "qualname": "is_internal_attribute",
+      "lineno": 115,
+      "complexity": 17,
+      "nesting": 2,
+      "sloc": 34,
+      "args_count": 2
+    },
+    {
+      "path": "jinja2/compiler.py",
+      "qualname": "CodeGenerator.signature",
+      "lineno": 481,
+      "complexity": 15,
+      "nesting": 3,
+      "sloc": 50,
+      "args_count": 3
+    },
+    {
+      "path": "jinja2/lexer.py",
+      "qualname": "Lexer.wrap",
+      "lineno": 615,
+      "complexity": 15,
+      "nesting": 3,
+      "sloc": 46,
+      "args_count": 3
+    },
+    {
+      "path": "jinja2/runtime.py",
+      "qualname": "Macro.__call__",
+      "lineno": 696,
+      "complexity": 15,
+      "nesting": 3,
+      "sloc": 44,
+      "args_count": 2
+    },
+    {
+      "path": "jinja2/ext.py",
+      "qualname": "extract_from_ast",
+      "lineno": 655,
+      "complexity": 14,
+      "nesting": 3,
+      "sloc": 65,
+      "args_count": 3
+    },
+    {
+      "path": "jinja2/filters.py",
+      "qualname": "do_filesizeformat",
+      "lineno": 704,
+      "complexity": 14,
+      "nesting": 3,
+      "sloc": 28,
+      "args_count": 2
+    },
+    {
+      "path": "jinja2/bccache.py",
+      "qualname": "FileSystemBytecodeCache._get_default_cache_dir",
+      "lineno": 214,
+      "complexity": 13,
+      "nesting": 2,
+      "sloc": 38,
+      "args_count": 0
+    },
+    {
+      "path": "jinja2/compiler.py",
+      "qualname": "CodeGenerator.macro_body",
+      "lineno": 614,
+      "complexity": 13,
+      "nesting": 3,
+      "sloc": 66,
+      "args_count": 2
+    },
+    {
+      "path": "jinja2/environment.py",
+      "qualname": "Environment._filter_test_common",
+      "lineno": 498,
+      "complexity": 13,
+      "nesting": 3,
+      "sloc": 44,
+      "args_count": 7
+    },
+    {
+      "path": "jinja2/meta.py",
+      "qualname": "find_referenced_templates",
+      "lineno": 62,
+      "complexity": 12,
+      "nesting": 6,
+      "sloc": 37,
+      "args_count": 1
+    },
+    {
+      "path": "jinja2/parser.py",
+      "qualname": "Parser.parse_primary",
+      "lineno": 643,
+      "complexity": 12,
+      "nesting": 2,
+      "sloc": 39,
+      "args_count": 1
+    },
+    {
+      "path": "jinja2/ext.py",
+      "qualname": "InternationalizationExtension._parse_block",
+      "lineno": 480,
+      "complexity": 11,
+      "nesting": 4,
+      "sloc": 44,
+      "args_count": 2
+    },
+    {
+      "path": "jinja2/ext.py",
+      "qualname": "InternationalizationExtension._make_node",
+      "lineno": 527,
+      "complexity": 11,
+      "nesting": 3,
+      "sloc": 44,
+      "args_count": 7
+    }
+  ],
+  "dependency": {
+    "node_count": 25,
+    "edge_count": 91,
+    "cycle_count": 50,
+    "cycles": [
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.compiler",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.debug",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.environment",
+        "jinja2.exceptions",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.environment",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.compiler",
+        "jinja2.exceptions",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.compiler",
+        "jinja2.utils",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.debug",
+        "jinja2.exceptions",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.debug",
+        "jinja2.utils",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.defaults",
+        "jinja2.filters",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.defaults",
+        "jinja2.tests",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.defaults",
+        "jinja2.utils",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.environment",
+        "jinja2.compiler",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.environment",
+        "jinja2.debug",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.environment",
+        "jinja2.exceptions",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.environment",
+        "jinja2.ext",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.lexer",
+        "jinja2.environment",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.lexer",
+        "jinja2.exceptions",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.compiler",
+        "jinja2.nodes",
+        "jinja2.utils",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.defaults",
+        "jinja2.filters",
+        "jinja2.exceptions",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.defaults",
+        "jinja2.filters",
+        "jinja2.runtime",
+        "jinja2.environment",
+        "jinja2.ext"
+      ],
+      [
+        "jinja2.defaults",
+        "jinja2.filters",
+        "jinja2.sandbox",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.defaults",
+        "jinja2.filters",
+        "jinja2.utils",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.defaults",
+        "jinja2.tests",
+        "jinja2.utils",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.environment",
+        "jinja2.compiler",
+        "jinja2.exceptions",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.environment",
+        "jinja2.debug",
+        "jinja2.exceptions",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.environment",
+        "jinja2.defaults",
+        "jinja2.filters",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.environment",
+        "jinja2.defaults",
+        "jinja2.tests",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.environment",
+        "jinja2.ext",
+        "jinja2.exceptions",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.environment",
+        "jinja2.lexer",
+        "jinja2.exceptions",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.environment",
+        "jinja2.loaders",
+        "jinja2.exceptions",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.environment",
+        "jinja2.nodes",
+        "jinja2.compiler",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.environment",
+        "jinja2.parser",
+        "jinja2.exceptions",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.lexer",
+        "jinja2.environment",
+        "jinja2.compiler",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.lexer",
+        "jinja2.environment",
+        "jinja2.debug",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.lexer",
+        "jinja2.environment",
+        "jinja2.exceptions",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.lexer",
+        "jinja2.environment",
+        "jinja2.ext",
+        "jinja2.runtime"
+      ],
+      [
+        "jinja2.async_utils",
+        "jinja2.utils",
+        "jinja2.runtime",
+        "jinja2.environment",
+        "jinja2.defaults",
+        "jinja2.filters"
+      ],
+      [
+        "jinja2.compiler",
+        "jinja2.idtracking",
+        "jinja2.nodes",
+        "jinja2.utils",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.compiler",
+        "jinja2.optimizer",
+        "jinja2.nodes",
+        "jinja2.utils",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.compiler",
+        "jinja2.runtime",
+        "jinja2.environment",
+        "jinja2.defaults",
+        "jinja2.filters",
+        "jinja2.nodes"
+      ],
+      [
+        "jinja2.compiler",
+        "jinja2.utils",
+        "jinja2.lexer",
+        "jinja2.exceptions",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.compiler",
+        "jinja2.visitor",
+        "jinja2.nodes",
+        "jinja2.utils",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.debug",
+        "jinja2.utils",
+        "jinja2.lexer",
+        "jinja2.exceptions",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.defaults",
+        "jinja2.filters",
+        "jinja2.exceptions",
+        "jinja2.runtime",
+        "jinja2.environment",
+        "jinja2.ext"
+      ],
+      [
+        "jinja2.defaults",
+        "jinja2.filters",
+        "jinja2.nodes",
+        "jinja2.utils",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.defaults",
+        "jinja2.filters",
+        "jinja2.sandbox",
+        "jinja2.exceptions",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ],
+      [
+        "jinja2.defaults",
+        "jinja2.filters",
+        "jinja2.sandbox",
+        "jinja2.runtime",
+        "jinja2.environment",
+        "jinja2.ext"
+      ],
+      [
+        "jinja2.defaults",
+        "jinja2.filters",
+        "jinja2.utils",
+        "jinja2.runtime",
+        "jinja2.environment",
+        "jinja2.ext"
+      ],
+      [
+        "jinja2.defaults",
+        "jinja2.utils",
+        "jinja2.lexer",
+        "jinja2.exceptions",
+        "jinja2.runtime",
+        "jinja2.environment"
+      ]
+    ],
+    "fan_in": {
+      "jinja2": 0,
+      "jinja2._identifier": 1,
+      "jinja2.async_utils": 2,
+      "jinja2.bccache": 2,
+      "jinja2.compiler": 4,
+      "jinja2.constants": 1,
+      "jinja2.debug": 1,
+      "jinja2.defaults": 2,
+      "jinja2.environment": 16,
+      "jinja2.exceptions": 11,
+      "jinja2.ext": 1,
+      "jinja2.filters": 1,
+      "jinja2.idtracking": 1,
+      "jinja2.lexer": 4,
+      "jinja2.loaders": 2,
+      "jinja2.meta": 0,
+      "jinja2.nativetypes": 0,
+      "jinja2.nodes": 11,
+      "jinja2.optimizer": 1,
+      "jinja2.parser": 2,
+      "jinja2.runtime": 10,
+      "jinja2.sandbox": 1,
+      "jinja2.tests": 1,
+      "jinja2.utils": 13,
+      "jinja2.visitor": 3
+    },
+    "fan_out": {
+      "jinja2": 6,
+      "jinja2._identifier": 0,
+      "jinja2.async_utils": 1,
+      "jinja2.bccache": 1,
+      "jinja2.compiler": 8,
+      "jinja2.constants": 0,
+      "jinja2.debug": 3,
+      "jinja2.defaults": 3,
+      "jinja2.environment": 12,
+      "jinja2.exceptions": 1,
+      "jinja2.ext": 8,
+      "jinja2.filters": 7,
+      "jinja2.idtracking": 2,
+      "jinja2.lexer": 4,
+      "jinja2.loaders": 3,
+      "jinja2.meta": 3,
+      "jinja2.nativetypes": 3,
+      "jinja2.nodes": 3,
+      "jinja2.optimizer": 3,
+      "jinja2.parser": 4,
+      "jinja2.runtime": 5,
+      "jinja2.sandbox": 3,
+      "jinja2.tests": 3,
+      "jinja2.utils": 4,
+      "jinja2.visitor": 1
+    },
+    "pagerank": {
+      "jinja2": 0.007901,
+      "jinja2._identifier": 0.01923,
+      "jinja2.async_utils": 0.032822,
+      "jinja2.bccache": 0.019409,
+      "jinja2.compiler": 0.047393,
+      "jinja2.constants": 0.036682,
+      "jinja2.debug": 0.01829,
+      "jinja2.defaults": 0.020233,
+      "jinja2.environment": 0.146665,
+      "jinja2.exceptions": 0.080326,
+      "jinja2.ext": 0.01829,
+      "jinja2.filters": 0.013634,
+      "jinja2.idtracking": 0.012937,
+      "jinja2.lexer": 0.053313,
+      "jinja2.loaders": 0.019409,
+      "jinja2.meta": 0.007901,
+      "jinja2.nativetypes": 0.007901,
+      "jinja2.nodes": 0.086915,
+      "jinja2.optimizer": 0.012937,
+      "jinja2.parser": 0.020233,
+      "jinja2.runtime": 0.136853,
+      "jinja2.sandbox": 0.009556,
+      "jinja2.tests": 0.013634,
+      "jinja2.utils": 0.135438,
+      "jinja2.visitor": 0.0221
+    }
+  },
+  "smells": [
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/async_utils.py",
+      "line": 10,
+      "column": 0,
+      "symbol": "te",
+      "message": "导入的名称 te 未被使用（来源：typing_extensions）"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/bccache.py",
+      "line": 25,
+      "column": 0,
+      "symbol": "Environment",
+      "message": "导入的名称 Environment 未被使用（来源：environment.Environment）"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/bccache.py",
+      "line": 214,
+      "column": 0,
+      "symbol": "FileSystemBytecodeCache._get_default_cache_dir",
+      "message": "函数 FileSystemBytecodeCache._get_default_cache_dir 的圈复杂度为 13，超过阈值 10"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/bccache.py",
+      "line": 303,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/bccache.py",
+      "line": 313,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/bccache.py",
+      "line": 391,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/bccache.py",
+      "line": 406,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/compiler.py",
+      "line": 27,
+      "column": 0,
+      "symbol": "te",
+      "message": "导入的名称 te 未被使用（来源：typing_extensions）"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/compiler.py",
+      "line": 29,
+      "column": 0,
+      "symbol": "Environment",
+      "message": "导入的名称 Environment 未被使用（来源：environment.Environment）"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/compiler.py",
+      "line": 101,
+      "column": 0,
+      "symbol": "generate",
+      "message": "函数 generate 有 7 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/compiler.py",
+      "line": 301,
+      "column": 0,
+      "symbol": "CodeGenerator.__init__",
+      "message": "函数 CodeGenerator.__init__ 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/compiler.py",
+      "line": 481,
+      "column": 0,
+      "symbol": "CodeGenerator.signature",
+      "message": "函数 CodeGenerator.signature 的圈复杂度为 15，超过阈值 10"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/compiler.py",
+      "line": 614,
+      "column": 0,
+      "symbol": "CodeGenerator.macro_body",
+      "message": "函数 CodeGenerator.macro_body 的圈复杂度为 13，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "jinja2/compiler.py",
+      "line": 614,
+      "column": 0,
+      "symbol": "CodeGenerator.macro_body",
+      "message": "函数 CodeGenerator.macro_body 有 66 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/compiler.py",
+      "line": 784,
+      "column": 0,
+      "symbol": "CodeGenerator.pop_assign_tracking",
+      "message": "函数 CodeGenerator.pop_assign_tracking 的圈复杂度为 17，超过阈值 10"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/compiler.py",
+      "line": 829,
+      "column": 0,
+      "symbol": "CodeGenerator.visit_Template",
+      "message": "函数 CodeGenerator.visit_Template 的圈复杂度为 17，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "jinja2/compiler.py",
+      "line": 829,
+      "column": 0,
+      "symbol": "CodeGenerator.visit_Template",
+      "message": "函数 CodeGenerator.visit_Template 有 94 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "jinja2/compiler.py",
+      "line": 1042,
+      "column": 0,
+      "symbol": "CodeGenerator.visit_Include",
+      "message": "函数 CodeGenerator.visit_Include 有 52 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/compiler.py",
+      "line": 1181,
+      "column": 0,
+      "symbol": "CodeGenerator.visit_For",
+      "message": "函数 CodeGenerator.visit_For 的圈复杂度为 29，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "jinja2/compiler.py",
+      "line": 1181,
+      "column": 0,
+      "symbol": "CodeGenerator.visit_For",
+      "message": "函数 CodeGenerator.visit_For 有 108 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/compiler.py",
+      "line": 1503,
+      "column": 0,
+      "symbol": "CodeGenerator.visit_Output",
+      "message": "函数 CodeGenerator.visit_Output 的圈复杂度为 19，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "jinja2/compiler.py",
+      "line": 1503,
+      "column": 0,
+      "symbol": "CodeGenerator.visit_Output",
+      "message": "函数 CodeGenerator.visit_Output 有 51 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/compiler.py",
+      "line": 1532,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "jinja2/debug.py",
+      "line": 76,
+      "column": 0,
+      "symbol": "fake_traceback",
+      "message": "函数 fake_traceback 有 58 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/debug.py",
+      "line": 146,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/defaults.py",
+      "line": 11,
+      "column": 0,
+      "symbol": "te",
+      "message": "导入的名称 te 未被使用（来源：typing_extensions）"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 58,
+      "column": 0,
+      "symbol": "te",
+      "message": "导入的名称 te 未被使用（来源：typing_extensions）"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 60,
+      "column": 0,
+      "symbol": "BytecodeCache",
+      "message": "导入的名称 BytecodeCache 未被使用（来源：bccache.BytecodeCache）"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 61,
+      "column": 0,
+      "symbol": "Extension",
+      "message": "导入的名称 Extension 未被使用（来源：ext.Extension）"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 62,
+      "column": 0,
+      "symbol": "BaseLoader",
+      "message": "导入的名称 BaseLoader 未被使用（来源：loaders.BaseLoader）"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 294,
+      "column": 0,
+      "symbol": "Environment.__init__",
+      "message": "函数 Environment.__init__ 有 52 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 294,
+      "column": 0,
+      "symbol": "Environment.__init__",
+      "message": "函数 Environment.__init__ 有 22 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 386,
+      "column": 0,
+      "symbol": "Environment.overlay",
+      "message": "函数 Environment.overlay 有 61 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 386,
+      "column": 0,
+      "symbol": "Environment.overlay",
+      "message": "函数 Environment.overlay 有 22 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 476,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 498,
+      "column": 0,
+      "symbol": "Environment._filter_test_common",
+      "message": "函数 Environment._filter_test_common 的圈复杂度为 13，超过阈值 10"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 498,
+      "column": 0,
+      "symbol": "Environment._filter_test_common",
+      "message": "函数 Environment._filter_test_common 有 7 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 523,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 552,
+      "column": 0,
+      "symbol": "Environment.call_filter",
+      "message": "函数 Environment.call_filter 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 573,
+      "column": 0,
+      "symbol": "Environment.call_test",
+      "message": "函数 Environment.call_test 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 818,
+      "column": 0,
+      "symbol": "Environment.compile_templates",
+      "message": "函数 Environment.compile_templates 有 67 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 818,
+      "column": 0,
+      "symbol": "Environment.compile_templates",
+      "message": "函数 Environment.compile_templates 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 1167,
+      "column": 0,
+      "symbol": "Template.__new__",
+      "message": "函数 Template.__new__ 有 19 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 1294,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 1317,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 1347,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/environment.py",
+      "line": 1372,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/ext.py",
+      "line": 23,
+      "column": 0,
+      "symbol": "Token",
+      "message": "导入的名称 Token 未被使用（来源：lexer.Token）"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/ext.py",
+      "line": 24,
+      "column": 0,
+      "symbol": "TokenStream",
+      "message": "导入的名称 TokenStream 未被使用（来源：lexer.TokenStream）"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/ext.py",
+      "line": 25,
+      "column": 0,
+      "symbol": "Parser",
+      "message": "导入的名称 Parser 未被使用（来源：parser.Parser）"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/ext.py",
+      "line": 138,
+      "column": 0,
+      "symbol": "Extension.call_method",
+      "message": "函数 Extension.call_method 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/ext.py",
+      "line": 225,
+      "column": 0,
+      "symbol": "_make_new_npgettext.npgettext",
+      "message": "函数 _make_new_npgettext.npgettext 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "todo_comment",
+      "severity": "info",
+      "path": "jinja2/ext.py",
+      "line": 251,
+      "column": 7,
+      "symbol": "",
+      "message": "存在待办标记 TODO，请确认是否已处理"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/ext.py",
+      "line": 355,
+      "column": 0,
+      "symbol": "InternationalizationExtension.parse",
+      "message": "函数 InternationalizationExtension.parse 的圈复杂度为 25，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "jinja2/ext.py",
+      "line": 355,
+      "column": 0,
+      "symbol": "InternationalizationExtension.parse",
+      "message": "函数 InternationalizationExtension.parse 有 98 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/ext.py",
+      "line": 480,
+      "column": 0,
+      "symbol": "InternationalizationExtension._parse_block",
+      "message": "函数 InternationalizationExtension._parse_block 的圈复杂度为 11，超过阈值 10"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/ext.py",
+      "line": 527,
+      "column": 0,
+      "symbol": "InternationalizationExtension._make_node",
+      "message": "函数 InternationalizationExtension._make_node 的圈复杂度为 11，超过阈值 10"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/ext.py",
+      "line": 527,
+      "column": 0,
+      "symbol": "InternationalizationExtension._make_node",
+      "message": "函数 InternationalizationExtension._make_node 有 7 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/ext.py",
+      "line": 655,
+      "column": 0,
+      "symbol": "extract_from_ast",
+      "message": "函数 extract_from_ast 的圈复杂度为 14，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "jinja2/ext.py",
+      "line": 655,
+      "column": 0,
+      "symbol": "extract_from_ast",
+      "message": "函数 extract_from_ast 有 65 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/ext.py",
+      "line": 774,
+      "column": 0,
+      "symbol": "babel_extract",
+      "message": "函数 babel_extract 的圈复杂度为 11，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "jinja2/ext.py",
+      "line": 774,
+      "column": 0,
+      "symbol": "babel_extract",
+      "message": "函数 babel_extract 有 76 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/filters.py",
+      "line": 34,
+      "column": 0,
+      "symbol": "Environment",
+      "message": "导入的名称 Environment 未被使用（来源：environment.Environment）"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/filters.py",
+      "line": 35,
+      "column": 0,
+      "symbol": "EvalContext",
+      "message": "导入的名称 EvalContext 未被使用（来源：nodes.EvalContext）"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/filters.py",
+      "line": 36,
+      "column": 0,
+      "symbol": "Context",
+      "message": "导入的名称 Context 未被使用（来源：runtime.Context）"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/filters.py",
+      "line": 704,
+      "column": 0,
+      "symbol": "do_filesizeformat",
+      "message": "函数 do_filesizeformat 的圈复杂度为 14，超过阈值 10"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/filters.py",
+      "line": 746,
+      "column": 0,
+      "symbol": "do_urlize",
+      "message": "函数 do_urlize 的圈复杂度为 11，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "jinja2/filters.py",
+      "line": 746,
+      "column": 0,
+      "symbol": "do_urlize",
+      "message": "函数 do_urlize 有 62 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/filters.py",
+      "line": 746,
+      "column": 0,
+      "symbol": "do_urlize",
+      "message": "函数 do_urlize 有 7 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/filters.py",
+      "line": 874,
+      "column": 0,
+      "symbol": "do_truncate",
+      "message": "函数 do_truncate 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/filters.py",
+      "line": 922,
+      "column": 0,
+      "symbol": "do_wordwrap",
+      "message": "函数 do_wordwrap 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "jinja2/filters.py",
+      "line": 1202,
+      "column": 0,
+      "symbol": "sync_do_groupby",
+      "message": "函数 sync_do_groupby 有 65 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/filters.py",
+      "line": 1786,
+      "column": 0,
+      "symbol": "select_or_reject",
+      "message": "函数 select_or_reject 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/filters.py",
+      "line": 1802,
+      "column": 0,
+      "symbol": "async_select_or_reject",
+      "message": "函数 async_select_or_reject 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/idtracking.py",
+      "line": 7,
+      "column": 0,
+      "symbol": "te",
+      "message": "导入的名称 te 未被使用（来源：typing_extensions）"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/lexer.py",
+      "line": 20,
+      "column": 0,
+      "symbol": "Environment",
+      "message": "导入的名称 Environment 未被使用（来源：environment.Environment）"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "jinja2/lexer.py",
+      "line": 479,
+      "column": 0,
+      "symbol": "Lexer.__init__",
+      "message": "函数 Lexer.__init__ 有 91 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/lexer.py",
+      "line": 615,
+      "column": 0,
+      "symbol": "Lexer.wrap",
+      "message": "函数 Lexer.wrap 的圈复杂度为 15，超过阈值 10"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/lexer.py",
+      "line": 656,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "deep_nesting",
+      "severity": "warning",
+      "path": "jinja2/lexer.py",
+      "line": 669,
+      "column": 0,
+      "symbol": "Lexer.tokeniter",
+      "message": "函数 Lexer.tokeniter 的最大嵌套深度为 7，超过阈值 4"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/lexer.py",
+      "line": 669,
+      "column": 0,
+      "symbol": "Lexer.tokeniter",
+      "message": "函数 Lexer.tokeniter 的圈复杂度为 43，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "jinja2/lexer.py",
+      "line": 669,
+      "column": 0,
+      "symbol": "Lexer.tokeniter",
+      "message": "函数 Lexer.tokeniter 有 132 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/loaders.py",
+      "line": 21,
+      "column": 0,
+      "symbol": "Environment",
+      "message": "导入的名称 Environment 未被使用（来源：environment.Environment）"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/loaders.py",
+      "line": 22,
+      "column": 0,
+      "symbol": "Template",
+      "message": "导入的名称 Template 未被使用（来源：environment.Template）"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/meta.py",
+      "line": 12,
+      "column": 0,
+      "symbol": "Environment",
+      "message": "导入的名称 Environment 未被使用（来源：environment.Environment）"
+    },
+    {
+      "rule_id": "deep_nesting",
+      "severity": "warning",
+      "path": "jinja2/meta.py",
+      "line": 62,
+      "column": 0,
+      "symbol": "find_referenced_templates",
+      "message": "函数 find_referenced_templates 的最大嵌套深度为 6，超过阈值 4"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/meta.py",
+      "line": 62,
+      "column": 0,
+      "symbol": "find_referenced_templates",
+      "message": "函数 find_referenced_templates 的圈复杂度为 12，超过阈值 10"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/nativetypes.py",
+      "line": 111,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/nativetypes.py",
+      "line": 126,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/nodes.py",
+      "line": 16,
+      "column": 0,
+      "symbol": "te",
+      "message": "导入的名称 te 未被使用（来源：typing_extensions）"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/nodes.py",
+      "line": 18,
+      "column": 0,
+      "symbol": "Environment",
+      "message": "导入的名称 Environment 未被使用（来源：environment.Environment）"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/nodes.py",
+      "line": 511,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/nodes.py",
+      "line": 535,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/nodes.py",
+      "line": 727,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/nodes.py",
+      "line": 733,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/nodes.py",
+      "line": 750,
+      "column": 0,
+      "symbol": "_FilterTestCommon.as_const",
+      "message": "函数 _FilterTestCommon.as_const 的圈复杂度为 11，超过阈值 10"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/nodes.py",
+      "line": 783,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/nodes.py",
+      "line": 851,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/nodes.py",
+      "line": 873,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/nodes.py",
+      "line": 933,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/optimizer.py",
+      "line": 17,
+      "column": 0,
+      "symbol": "Environment",
+      "message": "导入的名称 Environment 未被使用（来源：environment.Environment）"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/parser.py",
+      "line": 13,
+      "column": 0,
+      "symbol": "te",
+      "message": "导入的名称 te 未被使用（来源：typing_extensions）"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/parser.py",
+      "line": 15,
+      "column": 0,
+      "symbol": "Environment",
+      "message": "导入的名称 Environment 未被使用（来源：environment.Environment）"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/parser.py",
+      "line": 643,
+      "column": 0,
+      "symbol": "Parser.parse_primary",
+      "message": "函数 Parser.parse_primary 的圈复杂度为 12，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "jinja2/parser.py",
+      "line": 685,
+      "column": 0,
+      "symbol": "Parser.parse_tuple",
+      "message": "函数 Parser.parse_tuple 有 53 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/parser.py",
+      "line": 872,
+      "column": 0,
+      "symbol": "Parser.parse_call_args",
+      "message": "函数 Parser.parse_call_args 的圈复杂度为 11，超过阈值 10"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/parser.py",
+      "line": 996,
+      "column": 0,
+      "symbol": "Parser.subparse",
+      "message": "函数 Parser.subparse 的圈复杂度为 11，超过阈值 10"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/runtime.py",
+      "line": 93,
+      "column": 0,
+      "symbol": "new_context",
+      "message": "函数 new_context 有 7 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "jinja2/runtime.py",
+      "line": 665,
+      "column": 0,
+      "symbol": "Macro.__init__",
+      "message": "函数 Macro.__init__ 有 8 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/runtime.py",
+      "line": 696,
+      "column": 0,
+      "symbol": "Macro.__call__",
+      "message": "函数 Macro.__call__ 的圈复杂度为 15，超过阈值 10"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/sandbox.py",
+      "line": 115,
+      "column": 0,
+      "symbol": "is_internal_attribute",
+      "message": "函数 is_internal_attribute 的圈复杂度为 17，超过阈值 10"
+    },
+    {
+      "rule_id": "deep_nesting",
+      "severity": "warning",
+      "path": "jinja2/sandbox.py",
+      "line": 288,
+      "column": 0,
+      "symbol": "SandboxedEnvironment.getitem",
+      "message": "函数 SandboxedEnvironment.getitem 的最大嵌套深度为 5，超过阈值 4"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/sandbox.py",
+      "line": 298,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "unused_import",
+      "severity": "warning",
+      "path": "jinja2/tests.py",
+      "line": 12,
+      "column": 0,
+      "symbol": "Environment",
+      "message": "导入的名称 Environment 未被使用（来源：environment.Environment）"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "jinja2/tests.py",
+      "line": 174,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/utils.py",
+      "line": 230,
+      "column": 0,
+      "symbol": "urlize",
+      "message": "函数 urlize 的圈复杂度为 25，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "jinja2/utils.py",
+      "line": 230,
+      "column": 0,
+      "symbol": "urlize",
+      "message": "函数 urlize 有 88 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "jinja2/utils.py",
+      "line": 353,
+      "column": 0,
+      "symbol": "generate_lorem_ipsum",
+      "message": "函数 generate_lorem_ipsum 的圈复杂度为 11，超过阈值 10"
+    },
+    {
+      "rule_id": "deep_nesting",
+      "severity": "warning",
+      "path": "jinja2/visitor.py",
+      "line": 61,
+      "column": 0,
+      "symbol": "NodeTransformer.generic_visit",
+      "message": "函数 NodeTransformer.generic_visit 的最大嵌套深度为 5，超过阈值 4"
+    }
+  ]
+}

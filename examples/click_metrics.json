@@ -1,0 +1,1832 @@
+{
+  "path": "site-packages/click",
+  "analyzed_at": "2026-12-24T07:07:26.089998+00:00",
+  "summary": {
+    "python_files": 17,
+    "total_lines": 11865,
+    "sloc": 8888,
+    "functions": 556,
+    "classes": 85,
+    "avg_complexity": 3.2212,
+    "max_complexity": 47,
+    "mean_mi": 16.9629,
+    "docstring_coverage": 39.0016,
+    "annotation_coverage": 99.5305,
+    "smell_count": 100,
+    "parse_error_count": 0
+  },
+  "smell_distribution": {
+    "too_many_arguments": 26,
+    "broad_except": 21,
+    "high_complexity": 27,
+    "long_function": 23,
+    "deep_nesting": 2,
+    "todo_comment": 1
+  },
+  "files": [
+    {
+      "path": "click/__init__.py",
+      "lines": 126,
+      "sloc": 113,
+      "blank_lines": 13,
+      "comment_lines": 0,
+      "functions": 1,
+      "classes": 0,
+      "complexity_total": 5,
+      "complexity_avg": 5.0,
+      "complexity_max": 5,
+      "halstead_volume": 4089.1350291621034,
+      "halstead_difficulty": 18.08411214953271,
+      "halstead_effort": 73948.37646195019,
+      "maintainability_index": 29.25301513251238,
+      "docstring_coverage": 0.0,
+      "annotation_coverage": 100.0,
+      "smell_count": 0,
+      "parse_error": null
+    },
+    {
+      "path": "click/_compat.py",
+      "lines": 627,
+      "sloc": 459,
+      "blank_lines": 127,
+      "comment_lines": 41,
+      "functions": 49,
+      "classes": 3,
+      "complexity_total": 126,
+      "complexity_avg": 2.5714285714285716,
+      "complexity_max": 20,
+      "halstead_volume": 24285.476943907004,
+      "halstead_difficulty": 92.6614785992218,
+      "halstead_effort": 2250328.202109733,
+      "maintainability_index": 10.883194325513106,
+      "docstring_coverage": 15.384615384615385,
+      "annotation_coverage": 99.24242424242425,
+      "smell_count": 18,
+      "parse_error": null
+    },
+    {
+      "path": "click/_termui_impl.py",
+      "lines": 929,
+      "sloc": 666,
+      "blank_lines": 154,
+      "comment_lines": 109,
+      "functions": 44,
+      "classes": 5,
+      "complexity_total": 176,
+      "complexity_avg": 4.0,
+      "complexity_max": 19,
+      "halstead_volume": 35404.765058749064,
+      "halstead_difficulty": 117.14285714285714,
+      "halstead_effort": 4147415.335453462,
+      "maintainability_index": 6.0182330507509185,
+      "docstring_coverage": 16.3265306122449,
+      "annotation_coverage": 98.95833333333333,
+      "smell_count": 8,
+      "parse_error": null
+    },
+    {
+      "path": "click/_textwrap.py",
+      "lines": 188,
+      "sloc": 154,
+      "blank_lines": 34,
+      "comment_lines": 0,
+      "functions": 5,
+      "classes": 1,
+      "complexity_total": 42,
+      "complexity_avg": 8.4,
+      "complexity_max": 30,
+      "halstead_volume": 5515.854210646355,
+      "halstead_difficulty": 93.35526315789474,
+      "halstead_effort": 514934.0213754722,
+      "maintainability_index": 24.95285522675796,
+      "docstring_coverage": 50.0,
+      "annotation_coverage": 100.0,
+      "smell_count": 3,
+      "parse_error": null
+    },
+    {
+      "path": "click/_utils.py",
+      "lines": 36,
+      "sloc": 23,
+      "blank_lines": 13,
+      "comment_lines": 0,
+      "functions": 1,
+      "classes": 1,
+      "complexity_total": 1,
+      "complexity_avg": 1.0,
+      "complexity_max": 1,
+      "halstead_volume": 515.735883197266,
+      "halstead_difficulty": 14.913043478260871,
+      "halstead_effort": 7691.191649420099,
+      "maintainability_index": 51.16836306728698,
+      "docstring_coverage": 50.0,
+      "annotation_coverage": 100.0,
+      "smell_count": 0,
+      "parse_error": null
+    },
+    {
+      "path": "click/_winconsole.py",
+      "lines": 297,
+      "sloc": 227,
+      "blank_lines": 57,
+      "comment_lines": 13,
+      "functions": 20,
+      "classes": 5,
+      "complexity_total": 41,
+      "complexity_avg": 2.05,
+      "complexity_max": 7,
+      "halstead_volume": 10632.86273615718,
+      "halstead_difficulty": 62.02356020942409,
+      "halstead_effort": 659488.0021145866,
+      "maintainability_index": 20.135347986342126,
+      "docstring_coverage": 0.0,
+      "annotation_coverage": 100.0,
+      "smell_count": 1,
+      "parse_error": null
+    },
+    {
+      "path": "click/core.py",
+      "lines": 3542,
+      "sloc": 2578,
+      "blank_lines": 629,
+      "comment_lines": 335,
+      "functions": 143,
+      "classes": 11,
+      "complexity_total": 589,
+      "complexity_avg": 4.118881118881119,
+      "complexity_max": 47,
+      "halstead_volume": 119717.98240777425,
+      "halstead_difficulty": 193.91713091922006,
+      "halstead_effort": 23215367.66795324,
+      "maintainability_index": 0.0,
+      "docstring_coverage": 55.1948051948052,
+      "annotation_coverage": 100.0,
+      "smell_count": 27,
+      "parse_error": null
+    },
+    {
+      "path": "click/decorators.py",
+      "lines": 551,
+      "sloc": 407,
+      "blank_lines": 132,
+      "comment_lines": 12,
+      "functions": 33,
+      "classes": 0,
+      "complexity_total": 75,
+      "complexity_avg": 2.272727272727273,
+      "complexity_max": 10,
+      "halstead_volume": 17009.022430447407,
+      "halstead_difficulty": 88.0,
+      "halstead_effort": 1496793.9738793718,
+      "maintainability_index": 13.14544047552417,
+      "docstring_coverage": 39.39393939393939,
+      "annotation_coverage": 100.0,
+      "smell_count": 3,
+      "parse_error": null
+    },
+    {
+      "path": "click/exceptions.py",
+      "lines": 347,
+      "sloc": 262,
+      "blank_lines": 79,
+      "comment_lines": 6,
+      "functions": 23,
+      "classes": 12,
+      "complexity_total": 55,
+      "complexity_avg": 2.391304347826087,
+      "complexity_max": 13,
+      "halstead_volume": 11434.458214105283,
+      "halstead_difficulty": 60.81944444444445,
+      "halstead_effort": 695437.3961050978,
+      "maintainability_index": 18.50994623703387,
+      "docstring_coverage": 31.428571428571427,
+      "annotation_coverage": 100.0,
+      "smell_count": 1,
+      "parse_error": null
+    },
+    {
+      "path": "click/formatting.py",
+      "lines": 315,
+      "sloc": 254,
+      "blank_lines": 55,
+      "comment_lines": 6,
+      "functions": 17,
+      "classes": 1,
+      "complexity_total": 45,
+      "complexity_avg": 2.6470588235294117,
+      "complexity_max": 7,
+      "halstead_volume": 9979.19845906413,
+      "halstead_difficulty": 81.70529801324504,
+      "halstead_effort": 815353.3840311504,
+      "maintainability_index": 19.183286244345705,
+      "docstring_coverage": 77.77777777777777,
+      "annotation_coverage": 100.0,
+      "smell_count": 1,
+      "parse_error": null
+    },
+    {
+      "path": "click/globals.py",
+      "lines": 67,
+      "sloc": 45,
+      "blank_lines": 22,
+      "comment_lines": 0,
+      "functions": 6,
+      "classes": 0,
+      "complexity_total": 10,
+      "complexity_avg": 1.6666666666666667,
+      "complexity_max": 3,
+      "halstead_volume": 1258.6748729229469,
+      "halstead_difficulty": 25.223684210526315,
+      "halstead_effort": 31748.41751833275,
+      "maintainability_index": 42.00707461334888,
+      "docstring_coverage": 66.66666666666667,
+      "annotation_coverage": 100.0,
+      "smell_count": 0,
+      "parse_error": null
+    },
+    {
+      "path": "click/parser.py",
+      "lines": 533,
+      "sloc": 382,
+      "blank_lines": 86,
+      "comment_lines": 65,
+      "functions": 21,
+      "classes": 4,
+      "complexity_total": 86,
+      "complexity_avg": 4.095238095238095,
+      "complexity_max": 9,
+      "halstead_volume": 17847.0255711387,
+      "halstead_difficulty": 117.73513513513512,
+      "halstead_effort": 2101221.967378227,
+      "maintainability_index": 13.354621203318873,
+      "docstring_coverage": 20.0,
+      "annotation_coverage": 96.92307692307692,
+      "smell_count": 2,
+      "parse_error": null
+    },
+    {
+      "path": "click/shell_completion.py",
+      "lines": 680,
+      "sloc": 495,
+      "blank_lines": 138,
+      "comment_lines": 47,
+      "functions": 27,
+      "classes": 5,
+      "complexity_total": 75,
+      "complexity_avg": 2.7777777777777777,
+      "complexity_max": 10,
+      "halstead_volume": 15018.536749357048,
+      "halstead_difficulty": 80.05194805194805,
+      "halstead_effort": 1202263.1236758032,
+      "maintainability_index": 11.60155833643157,
+      "docstring_coverage": 68.75,
+      "annotation_coverage": 100.0,
+      "smell_count": 1,
+      "parse_error": null
+    },
+    {
+      "path": "click/termui.py",
+      "lines": 941,
+      "sloc": 759,
+      "blank_lines": 169,
+      "comment_lines": 13,
+      "functions": 26,
+      "classes": 0,
+      "complexity_total": 105,
+      "complexity_avg": 4.038461538461538,
+      "complexity_max": 23,
+      "halstead_volume": 22400.837107748102,
+      "halstead_difficulty": 85.26173285198556,
+      "halstead_effort": 1909934.1891416635,
+      "maintainability_index": 6.166717129009935,
+      "docstring_coverage": 57.69230769230769,
+      "annotation_coverage": 100.0,
+      "smell_count": 17,
+      "parse_error": null
+    },
+    {
+      "path": "click/testing.py",
+      "lines": 736,
+      "sloc": 595,
+      "blank_lines": 131,
+      "comment_lines": 10,
+      "functions": 39,
+      "classes": 7,
+      "complexity_total": 89,
+      "complexity_avg": 2.282051282051282,
+      "complexity_max": 19,
+      "halstead_volume": 22183.72465981893,
+      "halstead_difficulty": 97.21374045801528,
+      "halstead_effort": 2156562.851471711,
+      "maintainability_index": 8.738853638809685,
+      "docstring_coverage": 36.95652173913044,
+      "annotation_coverage": 98.91304347826087,
+      "smell_count": 8,
+      "parse_error": null
+    },
+    {
+      "path": "click/types.py",
+      "lines": 1309,
+      "sloc": 984,
+      "blank_lines": 277,
+      "comment_lines": 48,
+      "functions": 70,
+      "classes": 27,
+      "complexity_total": 179,
+      "complexity_avg": 2.557142857142857,
+      "complexity_max": 17,
+      "halstead_volume": 43295.149013117996,
+      "halstead_difficulty": 103.03931203931205,
+      "halstead_effort": 4461102.368951178,
+      "maintainability_index": 1.90256085207549,
+      "docstring_coverage": 28.8659793814433,
+      "annotation_coverage": 98.98477157360406,
+      "smell_count": 5,
+      "parse_error": null
+    },
+    {
+      "path": "click/utils.py",
+      "lines": 641,
+      "sloc": 485,
+      "blank_lines": 131,
+      "comment_lines": 25,
+      "functions": 31,
+      "classes": 3,
+      "complexity_total": 92,
+      "complexity_avg": 2.967741935483871,
+      "complexity_max": 16,
+      "halstead_volume": 17244.983798868365,
+      "halstead_difficulty": 83.87659574468086,
+      "halstead_effort": 1446450.5347212525,
+      "maintainability_index": 11.348987763134659,
+      "docstring_coverage": 47.05882352941177,
+      "annotation_coverage": 100.0,
+      "smell_count": 5,
+      "parse_error": null
+    }
+  ],
+  "complex_functions": [
+    {
+      "path": "click/core.py",
+      "qualname": "Option.__init__",
+      "lineno": 2789,
+      "complexity": 47,
+      "nesting": 4,
+      "sloc": 111,
+      "args_count": 18
+    },
+    {
+      "path": "click/core.py",
+      "qualname": "Option.get_help_extra",
+      "lineno": 3159,
+      "complexity": 33,
+      "nesting": 3,
+      "sloc": 64,
+      "args_count": 1
+    },
+    {
+      "path": "click/_textwrap.py",
+      "qualname": "TextWrapper._wrap_chunks",
+      "lineno": 66,
+      "complexity": 30,
+      "nesting": 6,
+      "sloc": 82,
+      "args_count": 1
+    },
+    {
+      "path": "click/core.py",
+      "qualname": "Context.__init__",
+      "lineno": 306,
+      "complexity": 28,
+      "nesting": 2,
+      "sloc": 89,
+      "args_count": 16
+    },
+    {
+      "path": "click/termui.py",
+      "qualname": "style",
+      "lineno": 576,
+      "complexity": 23,
+      "nesting": 2,
+      "sloc": 110,
+      "args_count": 12
+    },
+    {
+      "path": "click/_compat.py",
+      "qualname": "open_stream",
+      "lineno": 372,
+      "complexity": 20,
+      "nesting": 3,
+      "sloc": 61,
+      "args_count": 5
+    },
+    {
+      "path": "click/core.py",
+      "qualname": "Option.consume_value",
+      "lineno": 3359,
+      "complexity": 20,
+      "nesting": 2,
+      "sloc": 43,
+      "args_count": 2
+    },
+    {
+      "path": "click/_termui_impl.py",
+      "qualname": "open_url",
+      "lineno": 756,
+      "complexity": 19,
+      "nesting": 3,
+      "sloc": 61,
+      "args_count": 3
+    },
+    {
+      "path": "click/testing.py",
+      "qualname": "CliRunner.invoke",
+      "lineno": 560,
+      "complexity": 19,
+      "nesting": 4,
+      "sloc": 114,
+      "args_count": 7
+    },
+    {
+      "path": "click/core.py",
+      "qualname": "Parameter.handle_parse_result",
+      "lineno": 2587,
+      "complexity": 17,
+      "nesting": 3,
+      "sloc": 58,
+      "args_count": 3
+    },
+    {
+      "path": "click/types.py",
+      "qualname": "Path.convert",
+      "lineno": 1028,
+      "complexity": 17,
+      "nesting": 3,
+      "sloc": 64,
+      "args_count": 3
+    },
+    {
+      "path": "click/_termui_impl.py",
+      "qualname": "_pipepager",
+      "lineno": 455,
+      "complexity": 16,
+      "nesting": 3,
+      "sloc": 66,
+      "args_count": 2
+    },
+    {
+      "path": "click/core.py",
+      "qualname": "Option._parse_decls",
+      "lineno": 3014,
+      "complexity": 16,
+      "nesting": 4,
+      "sloc": 55,
+      "args_count": 2
+    },
+    {
+      "path": "click/termui.py",
+      "qualname": "prompt",
+      "lineno": 129,
+      "complexity": 16,
+      "nesting": 3,
+      "sloc": 93,
+      "args_count": 10
+    },
+    {
+      "path": "click/utils.py",
+      "qualname": "echo",
+      "lineno": 234,
+      "complexity": 16,
+      "nesting": 3,
+      "sloc": 78,
+      "args_count": 5
+    },
+    {
+      "path": "click/core.py",
+      "qualname": "Command.main",
+      "lineno": 1377,
+      "complexity": 15,
+      "nesting": 4,
+      "sloc": 87,
+      "args_count": 6
+    },
+    {
+      "path": "click/core.py",
+      "qualname": "Command.shell_complete",
+      "lineno": 1310,
+      "complexity": 13,
+      "nesting": 3,
+      "sloc": 37,
+      "args_count": 2
+    },
+    {
+      "path": "click/exceptions.py",
+      "qualname": "MissingParameter.format_message",
+      "lineno": 173,
+      "complexity": 13,
+      "nesting": 3,
+      "sloc": 32,
+      "args_count": 0
+    },
+    {
+      "path": "click/core.py",
+      "qualname": "Parameter.process_value",
+      "lineno": 2460,
+      "complexity": 12,
+      "nesting": 3,
+      "sloc": 36,
+      "args_count": 2
+    },
+    {
+      "path": "click/types.py",
+      "qualname": "_NumberRangeBase.convert",
+      "lineno": 556,
+      "complexity": 12,
+      "nesting": 2,
+      "sloc": 27,
+      "args_count": 3
+    }
+  ],
+  "dependency": {
+    "node_count": 17,
+    "edge_count": 61,
+    "cycle_count": 50,
+    "cycles": [
+      [
+        "click.core",
+        "click.decorators"
+      ],
+      [
+        "click.core",
+        "click.exceptions"
+      ],
+      [
+        "click.core",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.parser"
+      ],
+      [
+        "click.core",
+        "click.shell_completion"
+      ],
+      [
+        "click.core",
+        "click.decorators",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.exceptions",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.formatting",
+        "click.parser"
+      ],
+      [
+        "click.core",
+        "click.parser",
+        "click.exceptions"
+      ],
+      [
+        "click.core",
+        "click.parser",
+        "click.shell_completion"
+      ],
+      [
+        "click.core",
+        "click.termui",
+        "click.exceptions"
+      ],
+      [
+        "click.core",
+        "click.termui",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.termui",
+        "click.types"
+      ],
+      [
+        "click._termui_impl",
+        "click.exceptions",
+        "click.core",
+        "click.termui"
+      ],
+      [
+        "click.core",
+        "click.decorators",
+        "click.utils",
+        "click.exceptions"
+      ],
+      [
+        "click.core",
+        "click.decorators",
+        "click.utils",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.exceptions",
+        "click.utils",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.formatting",
+        "click.parser",
+        "click.exceptions"
+      ],
+      [
+        "click.core",
+        "click.formatting",
+        "click.parser",
+        "click.shell_completion"
+      ],
+      [
+        "click.core",
+        "click.parser",
+        "click.exceptions",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.shell_completion",
+        "click.utils",
+        "click.exceptions"
+      ],
+      [
+        "click.core",
+        "click.termui",
+        "click.exceptions",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.termui",
+        "click.types",
+        "click.exceptions"
+      ],
+      [
+        "click.core",
+        "click.termui",
+        "click.types",
+        "click.shell_completion"
+      ],
+      [
+        "click.core",
+        "click.termui",
+        "click.utils",
+        "click.exceptions"
+      ],
+      [
+        "click.core",
+        "click.termui",
+        "click.utils",
+        "click.globals"
+      ],
+      [
+        "click._termui_impl",
+        "click.exceptions",
+        "click.globals",
+        "click.core",
+        "click.termui"
+      ],
+      [
+        "click._termui_impl",
+        "click.utils",
+        "click.exceptions",
+        "click.core",
+        "click.termui"
+      ],
+      [
+        "click._termui_impl",
+        "click.utils",
+        "click.globals",
+        "click.core",
+        "click.termui"
+      ],
+      [
+        "click.core",
+        "click.decorators",
+        "click.utils",
+        "click.exceptions",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.formatting",
+        "click.parser",
+        "click.exceptions",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.parser",
+        "click.exceptions",
+        "click.utils",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.parser",
+        "click.shell_completion",
+        "click.utils",
+        "click.exceptions"
+      ],
+      [
+        "click.core",
+        "click.parser",
+        "click.shell_completion",
+        "click.utils",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.shell_completion",
+        "click.utils",
+        "click.exceptions",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.termui",
+        "click.exceptions",
+        "click.utils",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.termui",
+        "click.types",
+        "click.exceptions",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.termui",
+        "click.types",
+        "click.utils",
+        "click.exceptions"
+      ],
+      [
+        "click.core",
+        "click.termui",
+        "click.types",
+        "click.utils",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.termui",
+        "click.utils",
+        "click.exceptions",
+        "click.globals"
+      ],
+      [
+        "click._termui_impl",
+        "click.exceptions",
+        "click.utils",
+        "click.globals",
+        "click.core",
+        "click.termui"
+      ],
+      [
+        "click._termui_impl",
+        "click.utils",
+        "click.exceptions",
+        "click.globals",
+        "click.core",
+        "click.termui"
+      ],
+      [
+        "click.core",
+        "click.formatting",
+        "click.parser",
+        "click.exceptions",
+        "click.utils",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.formatting",
+        "click.parser",
+        "click.shell_completion",
+        "click.utils",
+        "click.exceptions"
+      ],
+      [
+        "click.core",
+        "click.formatting",
+        "click.parser",
+        "click.shell_completion",
+        "click.utils",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.parser",
+        "click.shell_completion",
+        "click.utils",
+        "click.exceptions",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.termui",
+        "click.types",
+        "click.exceptions",
+        "click.utils",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.termui",
+        "click.types",
+        "click.shell_completion",
+        "click.utils",
+        "click.exceptions"
+      ],
+      [
+        "click.core",
+        "click.termui",
+        "click.types",
+        "click.shell_completion",
+        "click.utils",
+        "click.globals"
+      ],
+      [
+        "click.core",
+        "click.termui",
+        "click.types",
+        "click.utils",
+        "click.exceptions",
+        "click.globals"
+      ]
+    ],
+    "fan_in": {
+      "click": 0,
+      "click._compat": 9,
+      "click._termui_impl": 1,
+      "click._textwrap": 1,
+      "click._utils": 2,
+      "click._winconsole": 1,
+      "click.core": 8,
+      "click.decorators": 2,
+      "click.exceptions": 7,
+      "click.formatting": 3,
+      "click.globals": 6,
+      "click.parser": 3,
+      "click.shell_completion": 3,
+      "click.termui": 3,
+      "click.testing": 0,
+      "click.types": 3,
+      "click.utils": 9
+    },
+    "fan_out": {
+      "click": 9,
+      "click._compat": 1,
+      "click._termui_impl": 3,
+      "click._textwrap": 1,
+      "click._utils": 0,
+      "click._winconsole": 1,
+      "click.core": 10,
+      "click.decorators": 3,
+      "click.exceptions": 4,
+      "click.formatting": 3,
+      "click.globals": 1,
+      "click.parser": 4,
+      "click.shell_completion": 2,
+      "click.termui": 6,
+      "click.testing": 5,
+      "click.types": 5,
+      "click.utils": 3
+    },
+    "pagerank": {
+      "click": 0.010002,
+      "click._compat": 0.280467,
+      "click._termui_impl": 0.012959,
+      "click._textwrap": 0.015917,
+      "click._utils": 0.023564,
+      "click._winconsole": 0.248405,
+      "click.core": 0.096831,
+      "click.decorators": 0.019177,
+      "click.exceptions": 0.051704,
+      "click.formatting": 0.020877,
+      "click.globals": 0.055358,
+      "click.parser": 0.025092,
+      "click.shell_completion": 0.027327,
+      "click.termui": 0.020877,
+      "click.testing": 0.010002,
+      "click.types": 0.022135,
+      "click.utils": 0.059304
+    }
+  },
+  "smells": [
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/_compat.py",
+      "line": 58,
+      "column": 0,
+      "symbol": "_NonClosingTextIOWrapper.__init__",
+      "message": "函数 _NonClosingTextIOWrapper.__init__ 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/_compat.py",
+      "line": 75,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/_compat.py",
+      "line": 122,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/_compat.py",
+      "line": 134,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/_compat.py",
+      "line": 137,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/_compat.py",
+      "line": 147,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/_compat.py",
+      "line": 155,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/_compat.py",
+      "line": 164,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/_compat.py",
+      "line": 168,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/_compat.py",
+      "line": 239,
+      "column": 0,
+      "symbol": "_force_correct_text_stream",
+      "message": "函数 _force_correct_text_stream 有 7 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/_compat.py",
+      "line": 372,
+      "column": 0,
+      "symbol": "open_stream",
+      "message": "函数 open_stream 的圈复杂度为 20，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/_compat.py",
+      "line": 372,
+      "column": 0,
+      "symbol": "open_stream",
+      "message": "函数 open_stream 有 61 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/_compat.py",
+      "line": 533,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/_compat.py",
+      "line": 549,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/_compat.py",
+      "line": 557,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/_compat.py",
+      "line": 580,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/_compat.py",
+      "line": 598,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/_compat.py",
+      "line": 605,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/_termui_impl.py",
+      "line": 57,
+      "column": 0,
+      "symbol": "ProgressBar.__init__",
+      "message": "函数 ProgressBar.__init__ 有 62 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/_termui_impl.py",
+      "line": 57,
+      "column": 0,
+      "symbol": "ProgressBar.__init__",
+      "message": "函数 ProgressBar.__init__ 有 16 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/_termui_impl.py",
+      "line": 255,
+      "column": 0,
+      "symbol": "ProgressBar.render_progress",
+      "message": "函数 ProgressBar.render_progress 的圈复杂度为 11，超过阈值 10"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/_termui_impl.py",
+      "line": 455,
+      "column": 0,
+      "symbol": "_pipepager",
+      "message": "函数 _pipepager 的圈复杂度为 16，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/_termui_impl.py",
+      "line": 455,
+      "column": 0,
+      "symbol": "_pipepager",
+      "message": "函数 _pipepager 有 66 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/_termui_impl.py",
+      "line": 525,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/_termui_impl.py",
+      "line": 756,
+      "column": 0,
+      "symbol": "open_url",
+      "message": "函数 open_url 的圈复杂度为 19，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/_termui_impl.py",
+      "line": 756,
+      "column": 0,
+      "symbol": "open_url",
+      "message": "函数 open_url 有 61 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "deep_nesting",
+      "severity": "warning",
+      "path": "click/_textwrap.py",
+      "line": 66,
+      "column": 0,
+      "symbol": "TextWrapper._wrap_chunks",
+      "message": "函数 TextWrapper._wrap_chunks 的最大嵌套深度为 6，超过阈值 4"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/_textwrap.py",
+      "line": 66,
+      "column": 0,
+      "symbol": "TextWrapper._wrap_chunks",
+      "message": "函数 TextWrapper._wrap_chunks 的圈复杂度为 30，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/_textwrap.py",
+      "line": 66,
+      "column": 0,
+      "symbol": "TextWrapper._wrap_chunks",
+      "message": "函数 TextWrapper._wrap_chunks 有 82 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/_winconsole.py",
+      "line": 209,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 306,
+      "column": 0,
+      "symbol": "Context.__init__",
+      "message": "函数 Context.__init__ 的圈复杂度为 28，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 306,
+      "column": 0,
+      "symbol": "Context.__init__",
+      "message": "函数 Context.__init__ 有 89 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 306,
+      "column": 0,
+      "symbol": "Context.__init__",
+      "message": "函数 Context.__init__ 有 16 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 988,
+      "column": 0,
+      "symbol": "Command.__init__",
+      "message": "函数 Command.__init__ 有 12 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 1310,
+      "column": 0,
+      "symbol": "Command.shell_complete",
+      "message": "函数 Command.shell_complete 的圈复杂度为 13，超过阈值 10"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 1377,
+      "column": 0,
+      "symbol": "Command.main",
+      "message": "函数 Command.main 的圈复杂度为 15，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 1377,
+      "column": 0,
+      "symbol": "Command.main",
+      "message": "函数 Command.main 有 87 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 1377,
+      "column": 0,
+      "symbol": "Command.main",
+      "message": "函数 Command.main 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 1595,
+      "column": 0,
+      "symbol": "Group.__init__",
+      "message": "函数 Group.__init__ 的圈复杂度为 11，超过阈值 10"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 1595,
+      "column": 0,
+      "symbol": "Group.__init__",
+      "message": "函数 Group.__init__ 有 8 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 2158,
+      "column": 0,
+      "symbol": "Parameter.__init__",
+      "message": "函数 Parameter.__init__ 有 55 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 2158,
+      "column": 0,
+      "symbol": "Parameter.__init__",
+      "message": "函数 Parameter.__init__ 有 13 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "todo_comment",
+      "severity": "info",
+      "path": "click/core.py",
+      "line": 2163,
+      "column": 11,
+      "symbol": "",
+      "message": "存在待办标记 XXX，请确认是否已处理"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 2338,
+      "column": 0,
+      "symbol": "Parameter.consume_value",
+      "message": "函数 Parameter.consume_value 的圈复杂度为 11，超过阈值 10"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 2460,
+      "column": 0,
+      "symbol": "Parameter.process_value",
+      "message": "函数 Parameter.process_value 的圈复杂度为 12，超过阈值 10"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 2587,
+      "column": 0,
+      "symbol": "Parameter.handle_parse_result",
+      "message": "函数 Parameter.handle_parse_result 的圈复杂度为 17，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 2587,
+      "column": 0,
+      "symbol": "Parameter.handle_parse_result",
+      "message": "函数 Parameter.handle_parse_result 有 58 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 2636,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 2789,
+      "column": 0,
+      "symbol": "Option.__init__",
+      "message": "函数 Option.__init__ 的圈复杂度为 47，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 2789,
+      "column": 0,
+      "symbol": "Option.__init__",
+      "message": "函数 Option.__init__ 有 111 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 2789,
+      "column": 0,
+      "symbol": "Option.__init__",
+      "message": "函数 Option.__init__ 有 18 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 3014,
+      "column": 0,
+      "symbol": "Option._parse_decls",
+      "message": "函数 Option._parse_decls 的圈复杂度为 16，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 3014,
+      "column": 0,
+      "symbol": "Option._parse_decls",
+      "message": "函数 Option._parse_decls 有 55 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 3114,
+      "column": 0,
+      "symbol": "Option.get_help_record",
+      "message": "函数 Option.get_help_record 的圈复杂度为 11，超过阈值 10"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 3159,
+      "column": 0,
+      "symbol": "Option.get_help_extra",
+      "message": "函数 Option.get_help_extra 的圈复杂度为 33，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 3159,
+      "column": 0,
+      "symbol": "Option.get_help_extra",
+      "message": "函数 Option.get_help_extra 有 64 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/core.py",
+      "line": 3359,
+      "column": 0,
+      "symbol": "Option.consume_value",
+      "message": "函数 Option.consume_value 的圈复杂度为 20，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/decorators.py",
+      "line": 168,
+      "column": 0,
+      "symbol": "command",
+      "message": "函数 command 有 68 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/decorators.py",
+      "line": 421,
+      "column": 0,
+      "symbol": "version_option",
+      "message": "函数 version_option 有 84 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/decorators.py",
+      "line": 421,
+      "column": 0,
+      "symbol": "version_option",
+      "message": "函数 version_option 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/exceptions.py",
+      "line": 173,
+      "column": 0,
+      "symbol": "MissingParameter.format_message",
+      "message": "函数 MissingParameter.format_message 的圈复杂度为 13，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/formatting.py",
+      "line": 31,
+      "column": 0,
+      "symbol": "wrap_text",
+      "message": "函数 wrap_text 有 68 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/parser.py",
+      "line": 128,
+      "column": 0,
+      "symbol": "_Option.__init__",
+      "message": "函数 _Option.__init__ 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/parser.py",
+      "line": 265,
+      "column": 0,
+      "symbol": "_OptionParser.add_option",
+      "message": "函数 _OptionParser.add_option 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "deep_nesting",
+      "severity": "warning",
+      "path": "click/shell_completion.py",
+      "line": 575,
+      "column": 0,
+      "symbol": "_resolve_context",
+      "message": "函数 _resolve_context 的最大嵌套深度为 6，超过阈值 4"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/termui.py",
+      "line": 104,
+      "column": 0,
+      "symbol": "_build_prompt",
+      "message": "函数 _build_prompt 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/termui.py",
+      "line": 129,
+      "column": 0,
+      "symbol": "prompt",
+      "message": "函数 prompt 的圈复杂度为 16，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/termui.py",
+      "line": 129,
+      "column": 0,
+      "symbol": "prompt",
+      "message": "函数 prompt 有 93 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/termui.py",
+      "line": 129,
+      "column": 0,
+      "symbol": "prompt",
+      "message": "函数 prompt 有 10 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/termui.py",
+      "line": 242,
+      "column": 0,
+      "symbol": "confirm",
+      "message": "函数 confirm 的圈复杂度为 11，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/termui.py",
+      "line": 242,
+      "column": 0,
+      "symbol": "confirm",
+      "message": "函数 confirm 有 51 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/termui.py",
+      "line": 242,
+      "column": 0,
+      "symbol": "confirm",
+      "message": "函数 confirm 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/termui.py",
+      "line": 352,
+      "column": 0,
+      "symbol": "progressbar",
+      "message": "函数 progressbar 有 14 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/termui.py",
+      "line": 372,
+      "column": 0,
+      "symbol": "progressbar",
+      "message": "函数 progressbar 有 16 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/termui.py",
+      "line": 392,
+      "column": 0,
+      "symbol": "progressbar",
+      "message": "函数 progressbar 有 139 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/termui.py",
+      "line": 392,
+      "column": 0,
+      "symbol": "progressbar",
+      "message": "函数 progressbar 有 16 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/termui.py",
+      "line": 576,
+      "column": 0,
+      "symbol": "style",
+      "message": "函数 style 的圈复杂度为 23，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/termui.py",
+      "line": 576,
+      "column": 0,
+      "symbol": "style",
+      "message": "函数 style 有 110 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/termui.py",
+      "line": 576,
+      "column": 0,
+      "symbol": "style",
+      "message": "函数 style 有 12 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/termui.py",
+      "line": 717,
+      "column": 0,
+      "symbol": "secho",
+      "message": "函数 secho 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/termui.py",
+      "line": 772,
+      "column": 0,
+      "symbol": "edit",
+      "message": "函数 edit 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/termui.py",
+      "line": 782,
+      "column": 0,
+      "symbol": "edit",
+      "message": "函数 edit 有 6 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/testing.py",
+      "line": 231,
+      "column": 0,
+      "symbol": "Result.__init__",
+      "message": "函数 Result.__init__ 有 8 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/testing.py",
+      "line": 363,
+      "column": 0,
+      "symbol": "CliRunner.isolation",
+      "message": "函数 CliRunner.isolation 有 166 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/testing.py",
+      "line": 535,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/testing.py",
+      "line": 545,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/testing.py",
+      "line": 560,
+      "column": 0,
+      "symbol": "CliRunner.invoke",
+      "message": "函数 CliRunner.invoke 的圈复杂度为 19，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/testing.py",
+      "line": 560,
+      "column": 0,
+      "symbol": "CliRunner.invoke",
+      "message": "函数 CliRunner.invoke 有 114 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/testing.py",
+      "line": 560,
+      "column": 0,
+      "symbol": "CliRunner.invoke",
+      "message": "函数 CliRunner.invoke 有 7 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/testing.py",
+      "line": 669,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/types.py",
+      "line": 556,
+      "column": 0,
+      "symbol": "_NumberRangeBase.convert",
+      "message": "函数 _NumberRangeBase.convert 的圈复杂度为 12，超过阈值 10"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/types.py",
+      "line": 975,
+      "column": 0,
+      "symbol": "Path.__init__",
+      "message": "函数 Path.__init__ 有 9 个参数，超过阈值 5"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/types.py",
+      "line": 1028,
+      "column": 0,
+      "symbol": "Path.convert",
+      "message": "函数 Path.convert 的圈复杂度为 17，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/types.py",
+      "line": 1028,
+      "column": 0,
+      "symbol": "Path.convert",
+      "message": "函数 Path.convert 有 64 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/types.py",
+      "line": 1228,
+      "column": 0,
+      "symbol": "convert_type",
+      "message": "函数 convert_type 的圈复杂度为 12，超过阈值 10"
+    },
+    {
+      "rule_id": "broad_except",
+      "severity": "warning",
+      "path": "click/utils.py",
+      "line": 43,
+      "column": 0,
+      "symbol": "",
+      "message": "捕获了过于宽泛的异常类型 Exception/BaseException"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/utils.py",
+      "line": 60,
+      "column": 0,
+      "symbol": "make_default_short_help",
+      "message": "函数 make_default_short_help 的圈复杂度为 11，超过阈值 10"
+    },
+    {
+      "rule_id": "high_complexity",
+      "severity": "warning",
+      "path": "click/utils.py",
+      "line": 234,
+      "column": 0,
+      "symbol": "echo",
+      "message": "函数 echo 的圈复杂度为 16，超过阈值 10"
+    },
+    {
+      "rule_id": "long_function",
+      "severity": "warning",
+      "path": "click/utils.py",
+      "line": 234,
+      "column": 0,
+      "symbol": "echo",
+      "message": "函数 echo 有 78 行有效代码，超过阈值 50"
+    },
+    {
+      "rule_id": "too_many_arguments",
+      "severity": "warning",
+      "path": "click/utils.py",
+      "line": 370,
+      "column": 0,
+      "symbol": "open_file",
+      "message": "函数 open_file 有 6 个参数，超过阈值 5"
+    }
+  ]
+}

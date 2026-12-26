@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qwerty-analyzer"
+version = "1.0.0"
+description = "基于 AST 与 Git 历史的 Python 开源项目演化分析工具"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "qwerty-analyzer contributors" }]
+keywords = ["static-analysis", "ast", "git", "software-evolution", "code-smells"]
+dependencies = [
+    "networkx>=2.8",
+    "matplotlib>=3.5",
+]
+
+[project.scripts]
+qwerty = "qwerty.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["qwerty*"]
